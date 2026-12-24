@@ -3,6 +3,8 @@ import assert from "node:assert";
 import { execFileSync } from "node:child_process";
 import { readdirSync, readFileSync } from "node:fs";
 import { review, RULES } from "./review.mjs";
+import { outliers } from "./outliers.mjs";
+import { cues, reviewStory, RULES as STORY, timeline } from "./story.mjs";
 import { captionLines, useStyle } from "./templates.mjs";
 
 const node = (...a) => execFileSync(process.execPath, a, { encoding: "utf8" });
@@ -20,10 +22,20 @@ for (const f of readdirSync("examples").filter((f) => f.endsWith(".json"))) {
   assert.deepEqual(review(json(`examples/${f}`)), [], `${f} must pass the quality gate`);
 }
 
+// story: a sound one passes, a bad one trips every rule
+const good = json("examples/script/story.json");
+assert.deepEqual(reviewStory(good), []);
+assert.equal(cues(timeline(good))[0].at, 0);
+const beat = (role, more) => ({ role, energy: 3, music: "low", shows: "x", seconds: 40, ...more });
+const dull = [beat("context", { asks: ["why"], shows: "" }), beat("step", { seconds: 200 }), beat("step"), beat("nope", { answers: ["who"] })];
+const wrong = { duration: 30, scenes: [{ start: 0, items: [{ at: 1 }, { at: 2 }] }], story: { beats: [beat("hook", { start: 0, energy: 1 }), beat("step", { start: 10 }), beat("payoff", { start: 20, energy: 5 })] } };
+const broken = new Set([...reviewStory({ beats: dull }), ...reviewStory(wrong)].map((f) => f.rule));
+assert.deepEqual(Object.keys(STORY).filter((rule) => !broken.has(rule)), []);
+
 // one deliberately bad video must trip every rule
 const word = (at, text, more) => ({ at, text, ...more });
 const slop = {
-  duration: 40, references: ["nope/nothing"], format: "faceless",
+  duration: 40, story: { beats: [beat("step")] }, references: ["nope/nothing"], format: "faceless",
   scenes: [
     { id: "a", start: 0, end: 2, layout: "bullets", items: [word(0, "this is a whole sentence nobody will read", { sound: "click", color: "good" }), word(1.7, "Gone", { sound: "click", color: "good" }), word(1, "Banana", { sound: "click", color: "good" })] },
     { id: "b", start: 2, end: 4, layout: "bullets", items: [word(2, "x")], camera: [2.2, 2.6, 3].map((at) => ({ at, zoom: 1, move: "cut" })) },
@@ -32,8 +44,14 @@ const slop = {
     { id: "e", start: 30, end: 40, layout: null, items: Array.from({ length: 9 }, () => ({ at: 30, sound: "click" })) },
   ],
 };
-const tripped = new Set([...review(slop, [{ word: "banana", start: 0.1 }]), ...review({ ...slop, references: [] })].map((f) => f.rule));
+const tripped = new Set([...review(slop, [{ word: "banana", start: 0.1 }]), ...review({ ...slop, references: [], story: undefined })].map((f) => f.rule));
 assert.deepEqual(Object.keys(RULES).filter((rule) => !tripped.has(rule)), []);
+
+// outliers are judged against their neighbours, so steady growth is not a hit
+const views = Array.from({ length: 40 }, (_, n) => ({ views: 1000 * (40 - n) }));
+assert(outliers(views).every((v) => v.times < 3));
+views[20] = { views: 200000, hit: true };
+assert(outliers(views)[0].hit);
 
 // captions: break at sentences, long pauses, scene changes and long lines; hidden where the view says so
 const say = (text, gap = 0.3) => text.split(" ").map((word, n) => ({ word, start: n * gap, end: n * gap + 0.2 }));

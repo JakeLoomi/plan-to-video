@@ -24,9 +24,7 @@ What holds for every style. The look and its own rules are in `styles/`.
 - No music is added. Put your own under the finished video.
 
 ## Script
-- Open with claim, problem, promise. No greeting.
-- Say how many parts there are, early.
-- Repeat one unit per section: claim, plain version, example, takeaway.
+See [STORY.md](STORY.md).
 
 ## Recording
 - Look at the lens, not the screen.

@@ -15,8 +15,9 @@ A free, open source skill that lets your AI make premium videos. Describe what y
 ## How it stays good
 
 1. **It draws on references.** `refs.mjs brief` boils the best matches in a shared, tagged library down to one page: how they open, pace, look and sound.
-2. **It checks itself.** `review.mjs` stops the usual signs of a lazy video: blank screens, text gone too soon, restless cameras, graphs with no source.
-3. **It learns.** Every weak moment becomes a rule, a style note or a reference, so the next video starts further ahead.
+2. **It plans the whole film at once.** Script, picture, edit and music sit on one timeline, so they build and turn together. See [docs/STORY.md](docs/STORY.md).
+3. **It checks itself.** `review.mjs` stops the usual signs of a lazy video: blank screens, text gone too soon, restless cameras, graphs with no source.
+4. **It learns.** Every weak moment becomes a rule, a style note or a reference, so the next video starts further ahead.
 
 It stays lean on purpose: a few small scripts, one plan file, and knowledge loaded only when needed.
 
@@ -40,6 +41,7 @@ The speech, voice and cutout models download the first time they are used.
 Open the folder in your AI agent and ask for a video. [AGENTS.md](AGENTS.md) tells it where to start. If yours does not read that file by itself, ask it to. It has been used with Claude Code so far, where these commands also work:
 
 - `/make-video`: put your recording or screens in the folder and say what you want. You approve a plan before anything renders.
+- `/write-script`: turn an idea or a rough draft into a script, planned together with its visuals, pace and music.
 - `/make-style`: describe your look, share your brand colours, or point at videos you like.
 - `/add-reference`: study a video and add it to the library.
 
@@ -66,6 +68,8 @@ It is small today. [Add one](CONTRIBUTING.md): it takes a link and a few tags.
 ```sh
 node build.mjs examples/demo.json --check                      # validate a plan
 node review.mjs examples/demo.json                             # check its quality
+node story.mjs examples/script/story.json                      # see a script as one timeline
+node outliers.mjs @channel                                     # find videos worth studying (needs yt-dlp)
 node build.mjs examples/demo.json                              # build it in video/
 npx hyperframes render video -o output.mp4 -q high
 ```

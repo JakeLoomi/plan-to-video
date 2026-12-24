@@ -1,0 +1,72 @@
+{
+  "promise": "You will know why more tasks at once means fewer finished, and the rule that fixes it",
+  "wpm": 160,
+  "beats": [
+    {
+      "role": "hook",
+      "energy": 4,
+      "music": "low",
+      "shows": "A real desk covered in nine half-finished things, seen from above",
+      "asks": [
+        "why nothing gets done"
+      ],
+      "line": "There are nine things on this desk. Every one of them was started this week. Not one is finished."
+    },
+    {
+      "role": "promise",
+      "energy": 3,
+      "music": "low",
+      "shows": "A hand lifts one sheet out of the pile; the rest blur",
+      "line": "You are not too busy. You are doing something that feels like work and quietly stops it. Give me one minute and you will see it on your own desk."
+    },
+    {
+      "role": "context",
+      "energy": 2,
+      "music": "low",
+      "shows": "The nine sheets laid in a row, each with a small gap in it",
+      "line": "Each time you leave a task, you have to load it back into your head when you return. What was I doing? Where was that file? One task, one restart. Nine tasks, and you spend the day restarting."
+    },
+    {
+      "role": "proof",
+      "energy": 3,
+      "music": "build",
+      "shows": "The same nine sheets as blocks of time; the gaps slide together into one long bar",
+      "line": "Watch what happens if I take only the restarts and push them together. That is the part of the day nobody plans, because it never looks like a task."
+    },
+    {
+      "role": "turn",
+      "energy": 1,
+      "music": "silence",
+      "shows": "Hold on the long bar. Nothing moves.",
+      "asks": [
+        "what to do instead"
+      ],
+      "line": "So the obvious fix is to work faster. But faster only gets you to the next restart sooner."
+    },
+    {
+      "role": "step",
+      "energy": 3,
+      "music": "low",
+      "shows": "Six sheets go into a drawer. Three stay.",
+      "line": "Put six of them in a drawer. Not in the bin, in a drawer. Three stay on the desk, and the rule is simple. Nothing comes out until something is finished."
+    },
+    {
+      "role": "payoff",
+      "energy": 5,
+      "music": "full",
+      "shows": "Sheets leave the desk one at a time, stamped done, as new ones come out of the drawer",
+      "answers": [
+        "why nothing gets done",
+        "what to do instead"
+      ],
+      "line": "One in, one out. You finish more because you are not starting more."
+    },
+    {
+      "role": "close",
+      "energy": 2,
+      "music": "low",
+      "shows": "The desk from above again, with one sheet on it",
+      "line": "Look at your desk. Pick the three. Close the drawer."
+    }
+  ]
+}

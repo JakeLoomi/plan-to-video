@@ -43,10 +43,12 @@ For a demo, follow one person through one task: name, problem or first screen, t
 
 Ask once whether they want live captions, unless they have said: `off`, `webcam` (only while they fill the screen) or `always`. If on, fix misheard words in `transcript.json` first, and keep the bottom 110 pixels free of graphics.
 
+**Story first.** Read `docs/STORY.md`. Map the recording or script to beats in the plan's `story`: role, energy, what is shown, and what the music should do. Scenes then serve beats. If the script itself is weak, say so and offer the `write-script` skill before editing around it. No script yet? Start there.
+
 One idea per scene. Set each item's `at` to the moment its word is spoken. Use the speaker's own words, 1-4 per item. Never invent figures; if a graph needs them, use the numbers spoken or label it "Example figures".
 For each idea, work down the "order of choice" in `docs/QUALITY.md` before reaching for cards.
 
-Run `node build.mjs --check` and `node review.mjs`. Fix what they find, or tell the user why it stays. Then show the plan as a table (time, mode, layout, what appears, sound) and list missing b-roll with timestamps. **Wait for the user's OK before rendering.**
+Run `node build.mjs --check` and `node review.mjs`. Fix what they find, or tell the user why it stays. Then show `node story.mjs plan.json` and the plan as a table (time, mode, layout, what appears, sound) and list missing b-roll with timestamps. **Wait for the user's OK before rendering.**
 
 ## 5. Build and inspect
 1. `node build.mjs`. The first build of a clip is slow, because it cuts the speaker out frame by frame. Run it in the background.
@@ -57,7 +59,8 @@ Run `node build.mjs --check` and `node review.mjs`. Fix what they find, or tell 
 1. If `output.mp4` exists, copy it to `output-vN.mp4` first.
 2. `npx hyperframes render video -o output.mp4 -q high`
 3. Check the duration with ffprobe, the loudness with `ffmpeg -i output.mp4 -af ebur128=peak=true -f null -` (about -14 LUFS, peak under -1 dB), and a few frames from the MP4 itself.
-4. Report what was made, what is still missing, and any recording problem worth fixing next time.
+4. Give the user the music cues from `story.mjs`: when it should start, build, stop and return. Music is theirs to add, unless they ask.
+5. Report what was made, what is still missing, and any recording problem worth fixing next time.
 
 ## Changing a finished video
 Follow "Close the loop" in `docs/QUALITY.md`, so the next video starts better.

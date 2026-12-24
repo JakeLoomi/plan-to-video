@@ -3,6 +3,7 @@
 // Every rule is one entry in RULES. Learned something from a bad video? Add a rule and a test.
 import { existsSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
+import { reviewStory } from "./story.mjs";
 
 const count = (t) => t.trim().split(/\s+/).length;
 const label = (s, i) => `${s.id} at ${i.at}s "${i.text}"`;
@@ -38,6 +39,8 @@ export const RULES = {
       const off = Math.min(...said.map((t) => Math.abs(t - i.at)));
       return said.length && off > 0.8 && `${label(s, i)}: appears ${off.toFixed(1)}s away from the word.`;
     }),
+  "no story": (plan) => (plan.story || plan.duration <= 30 ? [] : ['Scenes without a story. Add "story" so script, picture, edit and music are planned together: docs/STORY.md.']),
+  "story": (plan) => (plan.story ? reviewStory(plan).map((f) => `${f.rule}: ${f.what}`) : []),
   "no references": (plan) => (plan.references?.length ? [] : ['Built from nothing. Run: node refs.mjs brief "the look and format", then list the entries used in "references".']),
   "unknown reference": (plan) => (plan.references ?? []).filter((id) => !existsSync(new URL(`references/library/${id}.json`, import.meta.url))).map((id) => `${id} is not in the library.`),
 };

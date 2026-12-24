@@ -9,6 +9,7 @@ import { execFileSync, spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename } from "node:path";
 import { parseArgs } from "node:util";
+import { ROLES } from "./story.mjs";
 
 const LIB = new URL("references/library/", import.meta.url);
 const TAGS = JSON.parse(readFileSync(new URL("references/tags.json", import.meta.url), "utf8"));
@@ -79,6 +80,9 @@ function check(entries) {
       if (typeof v !== "string" || v.length < 15) bad(`notes.${n} is missing or too short`);
       else if (v.length > 600) bad(`notes.${n} is over 600 characters: summarise, do not transcribe`);
     }
+    // optional: how it did against its own channel, and its shape as [percent, role, what happens]
+    if (e.reach && !(e.reach.views > 0 && e.reach.usual > 0 && /^\d{4}-\d{2}-\d{2}$/.test(e.reach.checked))) bad("reach needs views, usual and the date checked");
+    if (e.shape && !(Array.isArray(e.shape) && e.shape.every(([p, role, what], n) => p >= (e.shape[n - 1]?.[0] ?? 0) && p <= 100 && ROLES.includes(role) && what?.length <= 120))) bad("shape must be [percent, role, short note] in order");
     for (const k of ["borrow", "avoid"]) if (!Array.isArray(e[k]) || !e[k].length) bad(`"${k}" needs at least one point`);
     if (/TODO/.test(JSON.stringify(e))) bad("still has TODO in it");
   }
@@ -134,6 +138,8 @@ if (cmd === "search") {
     };
     console.log(`From ${best.length} of ${load().length} references. Use as "references": ${JSON.stringify(best.map((r) => r.id))}\n`);
     console.log(`Visual changes a minute: ${range("changes_per_min")}   Words a minute: ${range("words_per_min")}\n`);
+    const shaped = best.filter((r) => r.shape);
+    if (shaped.length) console.log(`SHAPE\n${shaped.map((r) => `- ${r.title}${r.reach ? ` (${(r.reach.views / r.reach.usual).toFixed(1)}x its channel's usual views)` : ""}: ${r.shape.map(([p, role, what]) => `${p}% ${role}, ${what}`).join("; ")}`).join("\n")}\n`);
     for (const n of ["hook", "pacing", "visuals", "text", "sound", "script"]) console.log(`${n.toUpperCase()}\n${best.map((r) => `- ${r.notes[n]}`).join("\n")}\n`);
     for (const k of ["borrow", "avoid"]) console.log(`${k.toUpperCase()}\n${[...new Set(best.flatMap((r) => r[k]))].map((x) => `- ${x}`).join("\n")}\n`);
   }
