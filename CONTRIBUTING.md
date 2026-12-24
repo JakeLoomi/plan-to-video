@@ -8,6 +8,9 @@ The goal is premium video from any AI, free for everyone. A change is worth merg
 - **Lean.** No new dependency, setting or layout unless something real needs it. Removing code is a welcome contribution.
 - `npm test` passes.
 
+## Adding music or an effect
+Add it to `references/sound.json`. Read the licence at its source, not on a list, and put the date in `checked`. Links only: no audio files. `node sound.mjs check` must pass.
+
 ## Good first improvements
 - Add references. The library is small, and everything else depends on it.
 - Report a weak video: open an issue with a frame and say why it feels cheap.

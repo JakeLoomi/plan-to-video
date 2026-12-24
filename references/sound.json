@@ -1,0 +1,862 @@
+{
+  "music": [
+    {
+      "title": "Monkeys Spinning Monkeys",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400011",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "\"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+      "bpm": 144,
+      "fits": [
+        "entertaining",
+        "vlog"
+      ],
+      "feel": [
+        "playful"
+      ],
+      "views": 22800000,
+      "note": "Light flutes and plucked strings. Instantly reads as silly, and very familiar.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Sneaky Snitch",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100772",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "\"Sneaky Snitch\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+      "bpm": 87,
+      "fits": [
+        "entertaining",
+        "vlog",
+        "commentary"
+      ],
+      "feel": [
+        "playful"
+      ],
+      "views": 33000000,
+      "note": "Tiptoeing oboe and snare for plans, pranks and mischief.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Fluffing a Duck",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100768",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "\"Fluffing a Duck\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+      "bpm": 122,
+      "fits": [
+        "entertaining"
+      ],
+      "feel": [
+        "playful"
+      ],
+      "views": 6400000,
+      "note": "About a minute of clumsy trombone for visual jokes.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Investigations",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100646",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "\"Investigations\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+      "bpm": 94,
+      "fits": [
+        "entertaining",
+        "commentary",
+        "documentary"
+      ],
+      "feel": [
+        "playful"
+      ],
+      "views": 2200000,
+      "note": "Loafing, comic mystery that sits under talking without pushing it.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Local Forecast - Elevator",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300012",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "\"Local Forecast - Elevator\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+      "bpm": 82,
+      "fits": [
+        "entertaining",
+        "tutorial"
+      ],
+      "feel": [
+        "playful",
+        "calm"
+      ],
+      "views": 500000,
+      "note": "Lift music. Works as a joke while something loads or goes wrong.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Carefree",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "\"Carefree\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+      "bpm": 96,
+      "fits": [
+        "vlog",
+        "tutorial",
+        "inspiring"
+      ],
+      "feel": [
+        "warm",
+        "calm"
+      ],
+      "views": 1100000,
+      "note": "Gentle ukulele: friendly, and easily overused.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Wallpaper",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100843",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "\"Wallpaper\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+      "bpm": 92,
+      "fits": [
+        "tutorial",
+        "learning",
+        "talking-head"
+      ],
+      "feel": [
+        "clean",
+        "calm"
+      ],
+      "note": "Clean synths made to be ignored, which is what a lesson needs.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Deliberate Thought",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100261",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "\"Deliberate Thought\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+      "bpm": 69,
+      "fits": [
+        "tutorial",
+        "learning",
+        "talking-head",
+        "podcast"
+      ],
+      "feel": [
+        "calm"
+      ],
+      "note": "Slow, round electronic pad that leaves room for a voice.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Dream Culture",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300046",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "\"Dream Culture\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+      "bpm": 70,
+      "fits": [
+        "inspiring",
+        "vlog",
+        "learning"
+      ],
+      "feel": [
+        "calm",
+        "warm"
+      ],
+      "note": "Watery piano over a light beat, for reflective parts.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Impact Moderato",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100618",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "\"Impact Moderato\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+      "bpm": 100,
+      "fits": [
+        "tutorial",
+        "product-demo",
+        "talking-head"
+      ],
+      "feel": [
+        "clean",
+        "calm"
+      ],
+      "note": "Laid-back drums and simple guitar that keep things moving.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Hitman",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300013",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "\"Hitman\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+      "bpm": 76,
+      "fits": [
+        "documentary",
+        "entertaining"
+      ],
+      "feel": [
+        "bold",
+        "cinematic"
+      ],
+      "note": "Dark strings and choir for a chase or a reveal. Too big under talking.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Lotus",
+      "artist": "Kevin MacLeod",
+      "url": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900019",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "\"Lotus\" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0. http://creativecommons.org/licenses/by/4.0/",
+      "bpm": 98,
+      "fits": [
+        "commentary",
+        "learning"
+      ],
+      "feel": [
+        "calm"
+      ],
+      "views": 100000,
+      "note": "Percussion only, with no tune to fight the voice.",
+      "seen_in": [
+        "Nerdwriter1, Parasite's Perfect Montage"
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Cipher",
+      "artist": "LEMMiNO",
+      "url": "https://www.youtube.com/watch?v=b0q5PR1xpA0",
+      "use": "credit",
+      "licence": "CC BY-SA 4.0",
+      "credit": "LEMMiNO - Cipher https://www.youtube.com/watch?v=b0q5PR1xpA0 CC BY-SA 4.0",
+      "fits": [
+        "documentary",
+        "faceless",
+        "informing"
+      ],
+      "feel": [
+        "cinematic",
+        "techy"
+      ],
+      "views": 6400000,
+      "note": "Written for a film about an internet mystery. A common choice for unsolved and tech stories.",
+      "seen_in": [
+        "LEMMiNO, Cicada 3301"
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Firecracker",
+      "artist": "LEMMiNO",
+      "url": "https://www.youtube.com/watch?v=ulfoU2MziOc",
+      "use": "credit",
+      "licence": "CC BY-SA 4.0",
+      "credit": "LEMMiNO - Firecracker https://www.youtube.com/watch?v=ulfoU2MziOc CC BY-SA 4.0",
+      "fits": [
+        "documentary",
+        "faceless",
+        "informing"
+      ],
+      "feel": [
+        "cinematic",
+        "techy"
+      ],
+      "views": 1300000,
+      "note": "Background music by the maker of mystery and science documentaries. Listen before choosing: its mood has not been described yet.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Encounters",
+      "artist": "LEMMiNO",
+      "url": "https://www.youtube.com/watch?v=xdwWCl_5x2s",
+      "use": "credit",
+      "licence": "CC BY-SA 4.0",
+      "credit": "LEMMiNO - Encounters https://www.youtube.com/watch?v=xdwWCl_5x2s CC BY-SA 4.0",
+      "fits": [
+        "documentary",
+        "faceless",
+        "informing"
+      ],
+      "feel": [
+        "cinematic",
+        "techy"
+      ],
+      "views": 1100000,
+      "note": "Background music by the maker of mystery and science documentaries. Listen before choosing: its mood has not been described yet.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Nocturnal",
+      "artist": "LEMMiNO",
+      "url": "https://www.youtube.com/watch?v=epmoV2HRs9U",
+      "use": "credit",
+      "licence": "CC BY-SA 4.0",
+      "credit": "LEMMiNO - Nocturnal https://www.youtube.com/watch?v=epmoV2HRs9U CC BY-SA 4.0",
+      "fits": [
+        "documentary",
+        "faceless",
+        "informing"
+      ],
+      "feel": [
+        "cinematic",
+        "techy"
+      ],
+      "views": 800000,
+      "note": "Background music by the maker of mystery and science documentaries. Listen before choosing: its mood has not been described yet.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Undertow",
+      "artist": "Scott Buckley",
+      "url": "https://www.youtube.com/watch?v=mGpFFxNOiII",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "'Undertow' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+      "fits": [
+        "documentary",
+        "inspiring",
+        "faceless"
+      ],
+      "feel": [
+        "cinematic",
+        "premium"
+      ],
+      "views": 2200000,
+      "note": "Sombre piano and strings for loss or consequence.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Filaments",
+      "artist": "Scott Buckley",
+      "url": "https://www.youtube.com/watch?v=lR2lMI5Wn-A",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "'Filaments' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+      "fits": [
+        "documentary",
+        "inspiring",
+        "faceless"
+      ],
+      "feel": [
+        "cinematic",
+        "premium"
+      ],
+      "views": 800000,
+      "note": "Classical crossover, for wonder and scale.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Signal to Noise",
+      "artist": "Scott Buckley",
+      "url": "https://www.youtube.com/watch?v=x43OJXk8idI",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "'Signal to Noise' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+      "fits": [
+        "documentary",
+        "inspiring",
+        "faceless"
+      ],
+      "feel": [
+        "cinematic",
+        "premium"
+      ],
+      "views": 700000,
+      "note": "Cinematic classical, for a payoff that is allowed to play.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Cylinder Five",
+      "artist": "Chris Zabriskie",
+      "url": "https://www.youtube.com/watch?v=ye6fxEeZm2g",
+      "use": "credit",
+      "licence": "CC BY 4.0",
+      "credit": "Cylinder Five by Chris Zabriskie is licensed under a Creative Commons Attribution 4.0 licence. https://creativecommons.org/licenses/by/4.0/",
+      "fits": [
+        "documentary",
+        "podcast",
+        "learning"
+      ],
+      "feel": [
+        "calm",
+        "cinematic"
+      ],
+      "views": 100000,
+      "note": "Slow and sparse, for quiet stretches.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Chill Day",
+      "artist": "LAKEY INSPIRED",
+      "url": "https://soundcloud.com/lakeyinspired/chill-day",
+      "use": "credit",
+      "licence": "CC BY-SA, as marked on SoundCloud",
+      "credit": "LAKEY INSPIRED - Chill Day https://soundcloud.com/lakeyinspired/chill-day CC BY-SA",
+      "fits": [
+        "vlog",
+        "talking-head",
+        "tutorial"
+      ],
+      "feel": [
+        "calm",
+        "warm"
+      ],
+      "views": 15300000,
+      "note": "Relaxed beat. Other tracks by the same artist are not free: check each one.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Sky High",
+      "artist": "Elektronomia (NCS)",
+      "url": "https://www.youtube.com/watch?v=TW9d8vYrVFQ",
+      "use": "credit",
+      "licence": "NCS: free for independent creators, not for paid brand ads",
+      "credit": "Copy the exact credit from the track's page on ncs.io",
+      "fits": [
+        "entertaining",
+        "motion-graphics",
+        "vlog"
+      ],
+      "feel": [
+        "bold"
+      ],
+      "views": 292800000,
+      "note": "Progressive house with big lifts, for montages and gaming. Too busy to sit under a voice.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Invincible",
+      "artist": "DEAF KEV (NCS)",
+      "url": "https://www.youtube.com/watch?v=J2X5mJ3HDYE",
+      "use": "credit",
+      "licence": "NCS: free for independent creators, not for paid brand ads",
+      "credit": "Copy the exact credit from the track's page on ncs.io",
+      "fits": [
+        "entertaining",
+        "motion-graphics",
+        "vlog"
+      ],
+      "feel": [
+        "bold"
+      ],
+      "views": 296200000,
+      "note": "Glitch hop, for sport, gaming and fast montages. Too busy to sit under a voice.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Octavium",
+      "artist": "Robert Ruth",
+      "url": "https://www.epidemicsound.com/",
+      "use": "subscription",
+      "licence": "Epidemic Sound",
+      "fits": [
+        "faceless",
+        "documentary",
+        "learning"
+      ],
+      "note": "Credited in an engineering explainer.",
+      "seen_in": [
+        "Real Engineering, The Insane Engineering of the A-10 Warthog"
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Melted Mind",
+      "artist": "Max Anson",
+      "url": "https://www.epidemicsound.com/",
+      "use": "subscription",
+      "licence": "Epidemic Sound",
+      "fits": [
+        "faceless",
+        "documentary",
+        "learning"
+      ],
+      "note": "Credited in an engineering explainer.",
+      "seen_in": [
+        "Real Engineering, The Insane Engineering of the A-10 Warthog"
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Cruise Control",
+      "artist": "Martin Baekkevold",
+      "url": "https://www.epidemicsound.com/",
+      "use": "subscription",
+      "licence": "Epidemic Sound",
+      "fits": [
+        "faceless",
+        "documentary",
+        "learning"
+      ],
+      "note": "Credited in an engineering explainer.",
+      "seen_in": [
+        "Real Engineering, The Insane Engineering of the A-10 Warthog"
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "A Mellow Mood",
+      "artist": "Dream Cave",
+      "url": "https://www.epidemicsound.com/",
+      "use": "subscription",
+      "licence": "Epidemic Sound",
+      "fits": [
+        "faceless",
+        "documentary",
+        "informing"
+      ],
+      "note": "Credited in a 3D news reconstruction.",
+      "seen_in": [
+        "fern, Mapping the Trump Shooting"
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Transfer Coefficient",
+      "artist": "Ethan Sloan",
+      "url": "https://www.epidemicsound.com/",
+      "use": "subscription",
+      "licence": "Epidemic Sound",
+      "fits": [
+        "faceless",
+        "documentary",
+        "informing"
+      ],
+      "note": "Credited in a 3D news reconstruction.",
+      "seen_in": [
+        "fern, Mapping the Trump Shooting"
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Moonlit Serenity",
+      "artist": "Martin Landh",
+      "url": "https://www.epidemicsound.com/",
+      "use": "subscription",
+      "licence": "Epidemic Sound",
+      "fits": [
+        "faceless",
+        "documentary",
+        "informing"
+      ],
+      "note": "Credited in a 3D news reconstruction.",
+      "seen_in": [
+        "fern, Mapping the Trump Shooting"
+      ],
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Fade",
+      "artist": "Alan Walker",
+      "url": "https://www.youtube.com/watch?v=D9syciL3Xsg",
+      "use": "ask",
+      "licence": "Copyrighted, no longer free on NCS",
+      "fits": [
+        "vlog",
+        "entertaining"
+      ],
+      "feel": [
+        "bold"
+      ],
+      "views": 8000000,
+      "note": "Once the best-known free track, so old lists still recommend it.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Candyland",
+      "artist": "Tobu",
+      "url": "https://www.youtube.com/watch?v=IhchfhxvPKI",
+      "use": "ask",
+      "licence": "NCS upload is now private",
+      "fits": [
+        "vlog",
+        "entertaining"
+      ],
+      "feel": [
+        "playful",
+        "bold"
+      ],
+      "views": 31800000,
+      "note": "Bright gaming classic that is no longer offered by NCS. Ask the artist.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Resonance",
+      "artist": "HOME",
+      "url": "https://www.youtube.com/watch?v=8GW6sLrK40k",
+      "use": "ask",
+      "licence": "No free licence found",
+      "fits": [
+        "vlog",
+        "entertaining"
+      ],
+      "feel": [
+        "cinematic",
+        "calm"
+      ],
+      "views": 172900000,
+      "note": "The nostalgic synth sound of countless edits, but popular does not mean free.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Better Days",
+      "artist": "LAKEY INSPIRED",
+      "url": "https://soundcloud.com/lakeyinspired/better-days",
+      "use": "ask",
+      "licence": "All rights reserved, as marked on SoundCloud",
+      "fits": [
+        "vlog",
+        "entertaining"
+      ],
+      "feel": [
+        "calm",
+        "warm"
+      ],
+      "views": 25300000,
+      "note": "Often listed as free. Use Chill Day instead.",
+      "checked": "2026-12-24"
+    },
+    {
+      "title": "Good Old Days",
+      "artist": "Joakim Karud",
+      "url": "https://www.youtube.com/watch?v=Zk32VJHqbHI",
+      "use": "ask",
+      "licence": "All rights reserved; the artist has his own terms",
+      "fits": [
+        "vlog",
+        "entertaining"
+      ],
+      "feel": [
+        "warm",
+        "playful"
+      ],
+      "views": 2500000,
+      "note": "A vlog staple. Read the terms on the artist's site first.",
+      "checked": "2026-12-24"
+    }
+  ],
+  "effects": [
+    {
+      "name": "click",
+      "below_voice": 28,
+      "roles": [
+        "step",
+        "proof"
+      ],
+      "fits": [
+        "tutorial",
+        "product-demo",
+        "talking-head"
+      ],
+      "moment": "A button is pressed or one key item lands.",
+      "avoid": "One on every item.",
+      "find": "https://freesound.org/search/?q=ui%20click&f=license:%22Creative+Commons+0%22",
+      "bundled": "click"
+    },
+    {
+      "name": "swoosh",
+      "below_voice": 30,
+      "roles": [
+        "step",
+        "turn"
+      ],
+      "fits": [
+        "talking-head",
+        "product-demo",
+        "motion-graphics"
+      ],
+      "moment": "Something large slides or the scene changes once.",
+      "avoid": "Every cut. It is the fastest way to sound cheap.",
+      "find": "https://freesound.org/search/?q=soft%20swoosh&f=license:%22Creative+Commons+0%22",
+      "bundled": "swoosh"
+    },
+    {
+      "name": "pop",
+      "below_voice": 26,
+      "roles": [
+        "step"
+      ],
+      "fits": [
+        "tutorial",
+        "vlog",
+        "entertaining"
+      ],
+      "moment": "A small, friendly item appears.",
+      "avoid": "Serious topics, or lists with many items.",
+      "find": "https://freesound.org/search/?q=pop%20bubble&f=license:%22Creative+Commons+0%22"
+    },
+    {
+      "name": "ding",
+      "below_voice": 24,
+      "roles": [
+        "payoff",
+        "proof"
+      ],
+      "fits": [
+        "tutorial",
+        "learning",
+        "entertaining"
+      ],
+      "moment": "A right answer or a finished step.",
+      "avoid": "Using it more than twice; it sounds like a notification.",
+      "find": "https://freesound.org/search/?q=soft%20ding&f=license:%22Creative+Commons+0%22"
+    },
+    {
+      "name": "typing",
+      "below_voice": 30,
+      "roles": [
+        "step",
+        "context"
+      ],
+      "fits": [
+        "tutorial",
+        "documentary",
+        "faceless"
+      ],
+      "moment": "Text is really being typed on screen.",
+      "avoid": "Text that is not typed.",
+      "find": "https://freesound.org/search/?q=keyboard%20typing&f=license:%22Creative+Commons+0%22"
+    },
+    {
+      "name": "camera shutter",
+      "below_voice": 24,
+      "roles": [
+        "proof",
+        "context"
+      ],
+      "fits": [
+        "documentary",
+        "faceless",
+        "informing"
+      ],
+      "moment": "A photo or document is presented as evidence.",
+      "avoid": "More than one run of photos in a video.",
+      "find": "https://freesound.org/search/?q=camera%20shutter&f=license:%22Creative+Commons+0%22"
+    },
+    {
+      "name": "paper",
+      "below_voice": 28,
+      "roles": [
+        "proof"
+      ],
+      "fits": [
+        "documentary",
+        "faceless",
+        "learning"
+      ],
+      "moment": "A page, map or file is laid down or turned.",
+      "avoid": "Clean digital looks.",
+      "find": "https://freesound.org/search/?q=paper%20slide&f=license:%22Creative+Commons+0%22"
+    },
+    {
+      "name": "riser",
+      "below_voice": 22,
+      "roles": [
+        "step",
+        "proof"
+      ],
+      "fits": [
+        "documentary",
+        "product-demo",
+        "announcing"
+      ],
+      "moment": "The two seconds before a reveal. Stop it dead on the reveal.",
+      "avoid": "A riser with nothing at the end.",
+      "find": "https://freesound.org/search/?q=riser&f=license:%22Creative+Commons+0%22"
+    },
+    {
+      "name": "impact",
+      "below_voice": 16,
+      "roles": [
+        "hook",
+        "turn",
+        "payoff"
+      ],
+      "fits": [
+        "documentary",
+        "product-demo",
+        "announcing"
+      ],
+      "moment": "One title or fact that changes everything.",
+      "avoid": "Twice in one video.",
+      "find": "https://freesound.org/search/?q=deep%20impact%20boom&f=license:%22Creative+Commons+0%22"
+    },
+    {
+      "name": "low drone",
+      "below_voice": 30,
+      "roles": [
+        "hook",
+        "turn"
+      ],
+      "fits": [
+        "documentary",
+        "faceless"
+      ],
+      "moment": "Unease under a quiet moment, instead of music.",
+      "avoid": "Light topics, and phone speakers that cannot play it.",
+      "find": "https://freesound.org/search/?q=dark%20drone&f=license:%22Creative+Commons+0%22"
+    },
+    {
+      "name": "room tone",
+      "below_voice": 34,
+      "roles": [
+        "hook",
+        "context",
+        "close"
+      ],
+      "fits": [
+        "documentary",
+        "vlog",
+        "faceless"
+      ],
+      "moment": "A place feels real: street, office, rain.",
+      "avoid": "Leaving it on under dense explaining.",
+      "find": "https://freesound.org/search/?q=room%20tone%20ambience&f=license:%22Creative+Commons+0%22"
+    },
+    {
+      "name": "record scratch",
+      "below_voice": 14,
+      "roles": [
+        "turn"
+      ],
+      "fits": [
+        "entertaining",
+        "commentary"
+      ],
+      "moment": "A joke that stops everything. Let it be heard on its own.",
+      "avoid": "Premium or serious looks. It is a dated joke.",
+      "find": "https://freesound.org/search/?q=record%20scratch&f=license:%22Creative+Commons+0%22"
+    },
+    {
+      "name": "meme boom",
+      "below_voice": 14,
+      "roles": [
+        "turn"
+      ],
+      "fits": [
+        "entertaining",
+        "commentary"
+      ],
+      "moment": "A deadpan pause in fast comedy.",
+      "avoid": "Any calm style. The famous clips often have no clear licence, so use a CC0 boom.",
+      "find": "https://freesound.org/search/?q=boom%20bass%20hit&f=license:%22Creative+Commons+0%22"
+    }
+  ]
+}

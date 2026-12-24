@@ -21,7 +21,7 @@ What holds for every style. The look and its own rules are in `styles/`.
 
 ## Sound
 - A few quiet clicks on key moments, never on every item. They sit about 28 dB or more below the voice.
-- No music is added. Put your own under the finished video.
+- Choosing music and effects, and how loud: [SOUND.md](SOUND.md).
 
 ## Script
 See [STORY.md](STORY.md).

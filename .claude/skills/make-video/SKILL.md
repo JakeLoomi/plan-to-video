@@ -59,7 +59,7 @@ Run `node build.mjs --check` and `node review.mjs`. Fix what they find, or tell 
 1. If `output.mp4` exists, copy it to `output-vN.mp4` first.
 2. `npx hyperframes render video -o output.mp4 -q high`
 3. Check the duration with ffprobe, the loudness with `ffmpeg -i output.mp4 -af ebur128=peak=true -f null -` (about -14 LUFS, peak under -1 dB), and a few frames from the MP4 itself.
-4. Give the user the music cues from `story.mjs`: when it should start, build, stop and return. Music is theirs to add, unless they ask.
+4. Give the user the music cues and levels from `story.mjs`, and two or three tracks from `node sound.mjs "format, feel"` with the licence and the credit line to paste. Never suggest a track marked `ask` as free. Music is theirs to add, unless they ask.
 5. Report what was made, what is still missing, and any recording problem worth fixing next time.
 
 ## Changing a finished video
@@ -67,6 +67,7 @@ Follow "Close the loop" in `docs/QUALITY.md`, so the next video starts better.
 Most feedback is an edit to `plan.json`. Change the style file for colours, type and feel, and `templates.mjs` only for new layouts. When a preference will apply to future videos, add it to the `rules` of their style.
 
 ## Rules
+- Read `docs/SOUND.md` before choosing music or effects.
 - Sounds must be CC0, with title, author, licence and source in `sounds.json`. The build refuses others.
 - Ask before downloading or installing anything.
 - Never change the source recording, and never commit footage, transcripts or renders.

@@ -90,6 +90,16 @@ node refs.mjs brief "fast educational talking head, dark"
 
 It has 23 videos so far, 20 of them outliers that did 3 to 30 times better than usual for their channel. [Add one](CONTRIBUTING.md): it takes a link and a few tags.
 
+## Music and sound effects
+
+A tagged catalogue of popular tracks and effects: what they suit, how loud to set them, and what you must do to use them. Links only, no audio.
+
+```sh
+node sound.mjs "calm tutorial"
+```
+
+It also lists famous "free" tracks that are not free. See [docs/SOUND.md](docs/SOUND.md).
+
 ## Do it by hand
 
 ```sh

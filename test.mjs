@@ -3,6 +3,7 @@ import assert from "node:assert";
 import { execFileSync } from "node:child_process";
 import { readdirSync, readFileSync } from "node:fs";
 import { review, RULES } from "./review.mjs";
+import { check as checkSound, effects, find, music } from "./sound.mjs";
 import { outliers } from "./outliers.mjs";
 import { cues, reviewStory, RULES as STORY, timeline } from "./story.mjs";
 import { captionLines, useStyle } from "./templates.mjs";
@@ -46,6 +47,11 @@ const slop = {
 };
 const tripped = new Set([...review(slop, [{ word: "banana", start: 0.1 }]), ...review({ ...slop, references: [], story: undefined })].map((f) => f.rule));
 assert.deepEqual(Object.keys(RULES).filter((rule) => !tripped.has(rule)), []);
+
+// sound: complete, free tracks come before ones that need permission, and nothing is lost to a plain word
+assert.deepEqual(checkSound(), []);
+assert.equal(find("funny vlog", music)[0].use, "credit");
+assert(find("documentary", effects).length > 3);
 
 // outliers are judged against their neighbours, so steady growth is not a hit
 const views = Array.from({ length: 40 }, (_, n) => ({ views: 1000 * (40 - n) }));

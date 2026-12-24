@@ -6,7 +6,9 @@ import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
 export const ROLES = ["hook", "promise", "context", "step", "proof", "turn", "payoff", "close"];
-export const MUSIC = ["silence", "low", "build", "full"];
+// how far the music sits below the voice, in dB. Starting points: docs/SOUND.md
+export const LEVELS = { silence: null, low: 24, build: 20, full: 18 };
+export const MUSIC = Object.keys(LEVELS);
 const count = (t) => t.trim().split(/\s+/).filter(Boolean).length;
 const clock = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
 
@@ -81,7 +83,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   console.log(`Promise: ${(input.story ?? input).promise ?? "-"}\nLength: ${clock(beats.at(-1).end)}\n\n| Time | Beat | Energy | Says | Shows | Changes/min | Music |\n|---|---|---|---|---|---|---|`);
   const cell = (t) => (t ?? "").replaceAll("|", "/").replace(/\s+/g, " ");
   for (const b of beats) console.log(`| ${clock(b.start)} | ${b.role} | ${"#".repeat(b.energy)} | ${cell(b.says ?? b.line)} | ${cell(b.shows)} | ${b.changes ?? "-"} | ${b.music} |`);
-  console.log(`\nMusic cues: ${cues(beats).map((c) => `${clock(c.at)} ${c.music} (${c.why})`).join(", ")}\n`);
+  console.log(`\nMusic cues: ${cues(beats).map((c) => `${clock(c.at)} ${c.music}${LEVELS[c.music] ? ` -${LEVELS[c.music]} dB` : ""} (${c.why})`).join(", ")}\n`);
   for (const f of found) console.log(`${f.rule}: ${f.what}`);
   console.log(found.length ? `${found.length} to fix, or to justify to the user` : "The structure holds. Now read it aloud.");
   process.exitCode = found.length ? 1 : 0;
