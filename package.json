@@ -1,7 +1,7 @@
 {
   "name": "plan-to-video",
   "version": "0.1.0",
-  "description": "Make talking-head, faceless and product demo videos from a plan, with Claude Code and HyperFrames",
+  "description": "An open source skill for AI agents: premium talking-head, faceless and product demo videos from a plan",
   "type": "module",
   "private": true,
   "license": "MIT",

@@ -1,5 +1,6 @@
 // The reference library: tagged notes on videos worth learning from.
 //   node refs.mjs search "fast dark product launch" [--category product-demo] [--top 5] [--json]
+//   node refs.mjs brief "fast dark product launch" [--category product-demo]   what the best matches do, in one page
 //   node refs.mjs add video.mp4 --title "..." --creator "..." --category talking-head [--url https://...] [--transcript t.json]
 //   node refs.mjs check      every entry is complete and uses known tags
 //   node refs.mjs tags       every tag, by group
@@ -121,6 +122,21 @@ if (cmd === "search") {
   if (opt.json) console.log(JSON.stringify(found, null, 2));
   else if (!found.length) console.log("Nothing matched. Try other words, or see the choices with: node refs.mjs tags");
   else for (const r of found) console.log(`${r.score.toFixed(1).padStart(5)}  ${r.id}\n       ${r.title} (${r.creator})${r.url ? ` ${r.url}` : ""}\n       matched: ${r.matched.join(", ") || "words in the notes"}\n       ${r.notes.summary}\n`);
+} else if (cmd === "brief") {
+  const found = search(arg ?? "", load().filter((e) => !opt.category || e.category === opt.category)).slice(0, +opt.top);
+  // keep only entries that are close to the best match, so a weak one does not water it down
+  const best = found.filter((r) => r.score >= found[0].score * 0.4);
+  if (!best.length) console.log("Nothing matched. Try other words, or see the choices with: node refs.mjs tags");
+  else {
+    const range = (k) => {
+      const v = best.map((r) => r.measured[k]).filter((x) => x != null).sort((a, b) => a - b);
+      return v.length ? (v[0] === v.at(-1) ? `${v[0]}` : `${v[0]} to ${v.at(-1)}`) : "not measured";
+    };
+    console.log(`From ${best.length} of ${load().length} references. Use as "references": ${JSON.stringify(best.map((r) => r.id))}\n`);
+    console.log(`Visual changes a minute: ${range("changes_per_min")}   Words a minute: ${range("words_per_min")}\n`);
+    for (const n of ["hook", "pacing", "visuals", "text", "sound", "script"]) console.log(`${n.toUpperCase()}\n${best.map((r) => `- ${r.notes[n]}`).join("\n")}\n`);
+    for (const k of ["borrow", "avoid"]) console.log(`${k.toUpperCase()}\n${[...new Set(best.flatMap((r) => r[k]))].map((x) => `- ${x}`).join("\n")}\n`);
+  }
 } else if (cmd === "add") add(arg ?? "");
 else if (cmd === "check") {
   const entries = load(), problems = check(entries);
@@ -129,4 +145,4 @@ else if (cmd === "check") {
   console.log(`${entries.length} references, ${problems.length} problems`);
   process.exitCode = problems.length ? 1 : 0;
 } else if (cmd === "tags") for (const [g, t] of Object.entries(TAGS)) console.log(`${g}: ${Object.keys(t).join(", ")}`);
-else console.log("Use: node refs.mjs search | add | check | tags");
+else console.log("Use: node refs.mjs search | brief | add | check | tags");

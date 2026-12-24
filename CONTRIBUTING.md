@@ -1,11 +1,25 @@
 # Contributing
 
+The goal is premium video from any AI, free for everyone. A change is worth merging if it makes the next video **better**, or the project **smaller**.
+
+## What gets merged
+- **One improvement per pull request**, with proof: a before and after frame for anything visual.
+- **Knowledge in the right place.** Code can check it: a rule in `review.mjs`. It is a look: `styles/`. It was seen in a video: `references/`. It takes judgement: `docs/QUALITY.md`.
+- **Lean.** No new dependency, setting or layout unless something real needs it. Removing code is a welcome contribution.
+- `npm test` passes.
+
+## Good first improvements
+- Add references. The library is small, and everything else depends on it.
+- Report a weak video: open an issue with a frame and say why it feels cheap.
+- Turn a repeated complaint into a rule in `review.mjs`.
+- Vertical video, Mac and Linux testing, and richer faceless visuals.
+
 The most useful thing you can add is a **reference**: tagged notes on a video worth learning from. More good references mean better styles for everyone.
 
 ## Add a reference
 **No code:** open an issue with the "Suggest a reference" form.
 
-**With Claude Code:** put the video file anywhere on your computer and run `/add-reference`. Then open a pull request with the one new file in `references/library/`.
+**With an AI agent:** keep the video file on your computer and ask it to add the reference (`/add-reference` in Claude Code). Then open a pull request with the one new file in `references/library/`.
 
 Rules:
 - Link to the original. Never upload the video, frames, music or transcript.

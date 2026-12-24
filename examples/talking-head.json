@@ -129,18 +129,18 @@
           "at": 13.3,
           "text": "6 hours",
           "swap": true,
-          "strike_at": 13.9,
-          "out": 14.3
+          "strike_at": 14.0,
+          "out": 14.4
         },
         {
-          "at": 14.4,
+          "at": 14.5,
           "text": "1 hour",
           "swap": true,
           "color": "good",
           "sound": "click"
         },
         {
-          "at": 14.6,
+          "at": 14.5,
           "text": "per video",
           "size": "small"
         }
@@ -186,5 +186,9 @@
         }
       ]
     }
+  ],
+  "references": [
+    "talking-head/jeff-su-the-only-ai-tools-you-need-12-minute-guide",
+    "talking-head/ali-abdaal-the-skills-behind-financial-freedom"
   ]
 }

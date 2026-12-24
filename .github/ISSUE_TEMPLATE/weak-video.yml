@@ -1,0 +1,16 @@
+name: This looks cheap
+description: Report a weak result so the next one is better
+title: "Weak: "
+labels: [quality]
+body:
+  - type: textarea
+    id: frame
+    attributes: { label: A frame or short clip, description: Drag it in here. Only share what you are happy to make public. }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: Why does it feel cheap? }
+    validations: { required: true }
+  - type: textarea
+    id: plan
+    attributes: { label: The scene from plan.json, render: json }

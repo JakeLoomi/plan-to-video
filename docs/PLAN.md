@@ -12,6 +12,7 @@ Complete examples, one per format, are in [`examples/`](../examples). Times are 
 | `style` | `calm-dark` | A file in `styles/`, or a path to your own. |
 | `source` | `clip.mp4` for talking head | The recording. For the other formats it is optional: a voiceover, or `null` for silence. |
 | `output` | `output.mp4` | |
+| `references` | none | Library entries the plan draws on. `review.mjs` asks for at least one. |
 | `captions` | `off` | Live captions. `webcam`: only while the speaker fills the screen. `always`: the whole video. `off`: none. |
 | `transcript` | `transcript.json` | Word timings for the captions. Correct misheard words here. |
 | `fps` | `30` | |

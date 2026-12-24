@@ -1,119 +1,127 @@
 {
   "format": "faceless",
   "style": "warm-paper",
+  "references": [
+    "talking-head/ali-abdaal-the-skills-behind-financial-freedom"
+  ],
   "source": null,
-  "duration": 17,
+  "duration": 18.5,
   "scenes": [
     {
-      "id": "open",
+      "id": "claim",
       "start": 0,
-      "end": 3,
+      "end": 1.8,
       "layout": "title",
       "items": [
         {
-          "at": 0.3,
-          "text": "A short lesson on",
-          "size": "small"
-        },
-        {
-          "at": 0.8,
-          "text": "Saving time"
+          "at": 0,
+          "text": "You are not too busy"
         }
       ]
     },
     {
-      "id": "list",
-      "start": 3,
-      "end": 6.5,
-      "layout": "bullets",
-      "title": "Three habits",
+      "id": "turn",
+      "start": 1.8,
+      "end": 3.2,
+      "layout": "title",
       "items": [
         {
-          "at": 3.6,
-          "text": "Batch small jobs",
-          "icon": "list"
-        },
-        {
-          "at": 4.4,
-          "text": "Set a timer",
-          "icon": "clock"
-        },
-        {
-          "at": 5.2,
-          "text": "Stop at done",
-          "icon": "check",
-          "color": "good"
+          "at": 1.8,
+          "text": "You start too much",
+          "color": "anchor"
         }
       ]
     },
     {
-      "id": "number",
-      "start": 6.5,
-      "end": 9.5,
+      "id": "count",
+      "start": 3.2,
+      "end": 6.8,
       "layout": "statement",
-      "title": "Per week",
+      "title": "Open at once",
       "items": [
         {
-          "at": 6.9,
-          "text": "10 hours",
+          "at": 3.3,
+          "text": "9 tasks",
           "swap": true,
-          "strike_at": 7.6,
-          "out": 8.1
+          "strike_at": 4.5,
+          "out": 5
         },
         {
-          "at": 8.2,
-          "text": "6 hours",
+          "at": 5.1,
+          "text": "3 tasks",
           "swap": true,
           "color": "good"
         }
       ]
     },
     {
-      "id": "steps",
-      "start": 9.5,
-      "end": 13,
+      "id": "cost",
+      "start": 6.8,
+      "end": 10.4,
+      "layout": "graph",
+      "title": "Finished by Friday",
+      "note": "Example figures",
+      "unit": "",
+      "items": [
+        {
+          "at": 7.2,
+          "text": "9 open",
+          "value": 2,
+          "color": "bad"
+        },
+        {
+          "at": 8,
+          "text": "5 open",
+          "value": 4
+        },
+        {
+          "at": 8.8,
+          "text": "3 open",
+          "value": 7,
+          "color": "good"
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "start": 10.4,
+      "end": 14.6,
       "layout": "tiles",
-      "title": "The loop",
+      "title": "One in, one out",
       "connector": "arrow",
       "items": [
         {
-          "at": 10,
-          "text": "Plan",
+          "at": 10.9,
+          "text": "Pick three",
           "icon": "list"
         },
         {
-          "at": 10.7,
-          "text": "Do",
-          "icon": "bolt"
+          "at": 11.9,
+          "text": "Finish one",
+          "icon": "check",
+          "color": "good"
         },
         {
-          "at": 11.4,
-          "text": "Review",
-          "icon": "check"
+          "at": 12.9,
+          "text": "Add one",
+          "icon": "export"
         }
       ]
     },
     {
-      "id": "photo",
-      "start": 13,
-      "end": 15,
-      "broll": {
-        "need": "A calm desk photo or clip",
-        "start": 13,
-        "end": 15,
-        "required": true,
-        "file": null
-      }
-    },
-    {
       "id": "close",
-      "start": 15,
-      "end": 17,
+      "start": 14.6,
+      "end": 18.5,
       "layout": "title",
       "items": [
         {
-          "at": 15.2,
-          "text": "Start small"
+          "at": 14.8,
+          "text": "Finish more"
+        },
+        {
+          "at": 15.6,
+          "text": "by starting less",
+          "size": "small"
         }
       ]
     }

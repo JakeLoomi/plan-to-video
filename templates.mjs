@@ -86,7 +86,7 @@ export const layouts = {
   bullets: (s) => `${title(s)}<ul>${s.items.map((i) => `<li class="card" ${when(i)}>${icon(i.icon, i.color)}${text(i)}</li>`).join("")}</ul>`,
 
   tiles: (s) =>
-    `${title(s)}<div class="tiles ${s.connector === "vs" ? "vs" : ""}">${s.items
+    `${title(s)}<div class="tiles ${s.connector === "vs" ? "vs" : ""} ${s.items.length < 4 ? "few" : ""}">${s.items
       .map((i, n) => {
         const join = n ? `<div class="join" data-at="${i.at}" data-from="left">${s.connector === "vs" ? "vs" : arrow()}</div>` : "";
         return `${join}<div class="face"><div class="card tile" ${when(i)} data-focus>${icon(i.icon, i.color)}${text({ ...i, color: null })}</div></div>`;
@@ -176,10 +176,19 @@ const css = (id) => `
 .${id} .ic svg{width:50px;height:50px}
 .${id} ul{list-style:none;display:flex;flex-direction:column;gap:38px;transform-style:preserve-3d}
 .${id} li{display:flex;align-items:center;gap:34px;font-size:60px;font-weight:${S.weight};letter-spacing:-.02em;padding:26px 34px}
+.${id}.full.bullets .world{padding:90px 300px}
+.${id}.full.bullets h2{font-size:104px}
+.${id}.full li{font-size:76px;padding:34px 44px}
+.${id}.full.statement .world{padding:100px 240px 160px}
+.${id}.full .main{padding:90px 110px}
+.${id}.full .main h2{font-size:64px}
 .${id} .tiles{display:flex;align-items:center;gap:22px;transform-style:preserve-3d}
 .${id} .face{flex:1 1 0;min-width:0;transform-style:preserve-3d}
 .${id} .tile{height:290px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;font-size:47px;font-weight:${S.weight};letter-spacing:-.02em;line-height:1.1}
 .${id}.full .tile{height:330px;font-size:39px;padding:26px}
+.${id}.full .few .tile{height:460px;font-size:72px;padding:48px}
+.${id}.full .few .ic{width:120px;height:120px}
+.${id}.full .few .ic svg{width:68px;height:68px}
 .${id} .vs{gap:46px}
 .${id} .vs .tile{align-items:center;justify-content:center;gap:30px;font-size:80px;height:350px}
 .${id} .join{flex:none;display:flex;font-size:52px;font-weight:${S.weight};color:${C.muted}}
@@ -198,6 +207,8 @@ const css = (id) => `
 .${id} .u1{background:${mix(C.card, 65, C.ground)}}
 .${id} .u2{background:${mix(C.card, 35, C.ground)}}
 .${id} .statement p,.${id} .main p{font-size:176px;font-weight:${S.weight};letter-spacing:-.05em;line-height:1.08;white-space:nowrap}
+.${id}.full .main p{font-size:230px}
+.${id}.full .main p.small{font-size:76px}
 .${id} .main p.small{font-size:64px;font-weight:400;letter-spacing:-.02em;color:${C.muted};margin-top:14px}
 .${id} .swap{display:grid}
 .${id} .swap p{grid-area:1/1}
