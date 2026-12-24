@@ -1,15 +1,14 @@
-# Talking-head editor
+# Plan to video
 
-Turn one recording of you talking into an edited 16:9 YouTube video, with [Claude Code](https://claude.com/claude-code) as the editor and [HyperFrames](https://github.com/heygen-com/hyperframes) as the renderer.
+A free, open source video editor run by [Claude Code](https://claude.com/claude-code). Describe the video you want. Claude plans it, shows you the plan, and renders it with [HyperFrames](https://github.com/heygen-com/hyperframes).
 
-![A graphic made by the editor](docs/preview.png)
+![A product demo frame made with this project](docs/preview.png)
 
-You record. Claude transcribes the clip on your computer, plans the edit and shows it to you as a table. Once you approve, it renders the video.
-
-- Graphics appear on the word you say
-- Words and cards can sit behind you, and the camera makes room for them
-- Your voice is levelled for YouTube, with a few very quiet sound effects
-- Everything about the edit lives in one readable file, `plan.json`
+| Format | You bring | You get |
+|---|---|---|
+| **Talking head** | One recording of yourself | An edit with graphics, words behind you and calm camera moves |
+| **Faceless** | A voiceover or script | Titles, lists, steps, numbers and graphs in time with the words |
+| **Product demo** | Screenshots or screen recordings | A launch film with a camera that pushes in on each action |
 
 ## Set up
 
@@ -22,45 +21,53 @@ python -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt       # macOS, Linux
 ```
 
-The speech and cutout models download the first time they are used.
+The speech, voice and cutout models download the first time they are used.
 
-## Edit a video
+## Use it
 
-1. Put your recording in this folder as `clip.mp4`.
-2. Open the folder in Claude Code and run `/edit-talking-head`.
-3. Check the plan, then approve it.
+Open the folder in Claude Code.
 
-Ask for changes in plain words: "cross out the 8", "calmer camera", "use my screen recording at 0:46".
+- `/make-video`: put your recording or screens in the folder and say what you want. You approve a plan before anything renders.
+- `/make-style`: describe your look, share your brand colours, or point at videos you like.
+- `/add-reference`: study a video and add it to the library.
+
+Live captions are a switch: off, only while you fill the screen, or always. Ask Claude, or set `captions` in the plan.
+
+Then ask for changes in plain words: "calmer camera", "cross out the 8", "use my screen recording at 0:46".
+
+## Styles
+
+Three to start from: `calm-dark`, `product-black` and `warm-paper`. A style is one small file covering colours, type, motion and editing rules. See [docs/STYLES.md](docs/STYLES.md).
+
+## The reference library
+
+Tagged notes on videos worth learning from, built by everyone who uses this. When you ask for "fast, educational, dark", Claude searches it and uses what those videos do well.
+
+```sh
+node refs.mjs search "fast educational talking head, dark"
+```
+
+It is small today. [Add one](CONTRIBUTING.md): it takes a link and a few tags.
 
 ## Do it by hand
 
 ```sh
-.venv/Scripts/python transcribe.py clip.mp4        # word timings -> transcript.json
-# write plan.json: see docs/PLAN.md and examples/plan.json
-node build.mjs --check                             # validate the plan
-node build.mjs                                     # build the project in video/
+node build.mjs examples/demo.json --check                      # validate a plan
+node build.mjs examples/demo.json                              # build it in video/
 npx hyperframes render video -o output.mp4 -q high
 ```
 
-## What is where
-
-| File | Purpose |
-|---|---|
-| `.claude/skills/edit-talking-head/` | The workflow Claude follows |
-| `docs/STYLE.md` | Editing, colour, sound and recording rules |
-| `docs/PLAN.md` | Every field in `plan.json` |
-| `templates.mjs` | Layouts, icons and colours |
-| `build.mjs` | Plan to HyperFrames project |
-| `sounds.json` | Sound effects and their sources |
+Every plan field is in [docs/PLAN.md](docs/PLAN.md), and editing and recording advice is in [docs/CRAFT.md](docs/CRAFT.md).
 
 ## Good to know
 
-- Your footage, transcripts and renders are ignored by git.
-- Transcription and rendering run on your computer. Claude Code sends Anthropic what Claude reads, including the transcript and the frames it looks at.
+- Your footage, screens, transcripts and renders are ignored by git when they are in the main folder or `media/`.
+- Transcription and rendering run on your computer. Claude Code sends Anthropic what Claude reads, including transcripts and the frames it looks at.
 - HyperFrames collects usage telemetry. Turn it off with `npx hyperframes telemetry disable`.
-- The first build of a clip is slow, because the speaker is cut out frame by frame. Later builds reuse it.
-- It has only been used on Windows so far, and only makes 1920x1080 video.
+- The first build of a talking-head clip is slow, because the speaker is cut out frame by frame.
+- Videos are 1920x1080. Vertical videos are not supported yet, though the library accepts them as references.
+- Rendering has only been tried on Windows so far.
 
 ## Licence
 
-Code: [MIT](LICENSE). Sound effects: CC0, with sources in [`sounds.json`](sounds.json). HyperFrames, FFmpeg, GSAP and the models have their own licences.
+Code: [MIT](LICENSE). References, styles and sound effects: CC0; sound sources are in [`sounds.json`](sounds.json). HyperFrames, FFmpeg, GSAP and the models have their own licences.

@@ -8,7 +8,8 @@ src = sys.argv[1] if len(sys.argv) > 1 else "clip.mp4"
 out = sys.argv[2] if len(sys.argv) > 2 else "transcript.json"
 # ponytail: CPU int8 is quick enough for short clips; device="cuda" needs the CUDA libraries installed
 model = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
-segments, info = model.transcribe(src, word_timestamps=True, condition_on_previous_text=False)
+# The prompt only sets the writing style: without it some clips come back with no capitals or punctuation.
+segments, info = model.transcribe(src, word_timestamps=True, condition_on_previous_text=False, initial_prompt="Okay, let's begin. Here's what I think, and why.")
 
 words, segs = [], []
 for s in segments:

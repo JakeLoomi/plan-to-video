@@ -1,0 +1,92 @@
+{
+  "title": "Introducing X Numbers",
+  "creator": "Unknown",
+  "url": null,
+  "category": "product-demo",
+  "tags": {
+    "length": [
+      "short-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "announcing",
+      "selling"
+    ],
+    "topic": [
+      "tech",
+      "design"
+    ],
+    "feel": [
+      "premium",
+      "clean",
+      "calm"
+    ],
+    "colour": [
+      "dark",
+      "one-accent",
+      "cool-tones"
+    ],
+    "camera": [
+      "push-in",
+      "screen-follow"
+    ],
+    "graphics": [
+      "device-mockup",
+      "kinetic-type"
+    ],
+    "transitions": [
+      "morph",
+      "zoom-through",
+      "slide"
+    ],
+    "sound": [
+      "silent"
+    ],
+    "hook": [
+      "reveal"
+    ],
+    "structure": [
+      "feature-tour"
+    ]
+  },
+  "measured": {
+    "seconds": 31.3,
+    "width": 1280,
+    "height": 720,
+    "changes_per_min": 3.8,
+    "words_per_min": null,
+    "loudness_lufs": null,
+    "palette": [
+      "#000000",
+      "#07090A",
+      "#1D2022",
+      "#2E3236",
+      "#606A74",
+      "#D0D4D6"
+    ]
+  },
+  "notes": {
+    "summary": "Silent 31 second launch film: name reveal, then one user journey through a phone app, ending on the logo.",
+    "hook": "A single small word on black, then the product name rolls in letter by letter. The product itself appears by about 6 seconds.",
+    "pacing": "Bursts of movement of about half a second, then a still hold of one to two seconds so the screen can be read. It feels like one unbroken shot.",
+    "visuals": "Near-black stage with a faint cool glow. One phone, cropped by the frame. The camera pushes in on the part being used, eases back for context, and drifts slightly while holding.",
+    "text": "Almost no captions; the interface tells the story. Letters and digits spin into place like a counter, with motion blur, and one blue accent marks what is active.",
+    "sound": "The file studied has no sound track.",
+    "script": "One task from start to finish: get a number, share it, use it, get a friendly reply. It ends on the payoff, then the logo."
+  },
+  "borrow": [
+    "Push in on each action, then ease back",
+    "Hold still after every move so it can be read",
+    "Follow one user through one task",
+    "Reuse the same rolling letter effect for the name and inside the app"
+  ],
+  "avoid": [
+    "Showing every feature",
+    "Moving the camera while the viewer has to read"
+  ]
+}

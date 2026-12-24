@@ -1,0 +1,93 @@
+{
+  "title": "The Only AI Tools You Need (12-Minute Guide)",
+  "creator": "Jeff Su",
+  "url": "https://www.youtube.com/watch?v=htZRCE2GgIs",
+  "category": "talking-head",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "learning"
+    ],
+    "topic": [
+      "ai",
+      "productivity"
+    ],
+    "feel": [
+      "clean",
+      "techy"
+    ],
+    "colour": [
+      "dark",
+      "one-accent",
+      "cool-tones"
+    ],
+    "camera": [
+      "static",
+      "3d-move"
+    ],
+    "graphics": [
+      "cards",
+      "app-icons",
+      "screen-recording",
+      "text-behind-speaker",
+      "blurred-background"
+    ],
+    "transitions": [
+      "hard-cut",
+      "slide"
+    ],
+    "sound": [
+      "quiet-music",
+      "few-effects"
+    ],
+    "hook": [
+      "claim",
+      "problem"
+    ],
+    "structure": [
+      "list",
+      "comparison"
+    ]
+  },
+  "measured": {
+    "seconds": 715.6,
+    "width": 640,
+    "height": 360,
+    "changes_per_min": 12.7,
+    "words_per_min": 183,
+    "loudness_lufs": -20.6,
+    "palette": [
+      "#131114",
+      "#312D37",
+      "#62606B",
+      "#A5908F",
+      "#D6D1D4",
+      "#F5F4F7"
+    ]
+  },
+  "notes": {
+    "summary": "Scripted tour of about ten AI tools, sorted into groups, with a dense mix of panels, real screens and short talking shots.",
+    "hook": "Claim, why it is hard, what you will get, all inside 14 seconds. No greeting. The full map of categories follows by 0:20.",
+    "pacing": "Something changes every few seconds, usually an item arriving rather than a cut. Almost every change lands mid-sentence on the word it shows. Busy stretches are followed by a plain talking shot.",
+    "visuals": "Near-black ground with a faint grid and blue accent. App icons sit behind the speaker, category panels tilt like a folding screen, and the speaker shrinks to a rounded card while explaining.",
+    "text": "Two to eight words at a time, one accent colour on the key phrase. The current item is lit and the rest fade back.",
+    "sound": "Quiet voice-led mix. Background sits about 16 dB under the voice. Effects are rare and hard to notice.",
+    "script": "The same unit repeats for every tool: claim, plain version, real example, rule of thumb. Short recap after each group."
+  },
+  "borrow": [
+    "Repeat one unit per section so the viewer learns the rhythm",
+    "Show the whole map early",
+    "Light the current item and fade the others"
+  ],
+  "avoid": [
+    "Matching this density without this much screen footage"
+  ]
+}

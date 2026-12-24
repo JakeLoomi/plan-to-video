@@ -1,18 +1,17 @@
-# Style guide
+# Craft guide
 
-The default look. Change it to make it yours.
+What holds for every style. The look and its own rules are in `styles/`.
 
 ## Editing
 - **Less is more.** A jump cut or zoom marks one key moment. It is never a rhythm.
-- **Side text moves the camera.** Text on the left, speaker slides right, and the camera then holds. Keep text on the same side while a thought lasts.
+- **Make room for text.** When it sits beside a speaker, the camera moves them across once, then holds.
 - **One idea per scene.** Items arrive on the word they illustrate, usually mid-sentence.
 - **Contrast is the calm.** Follow a busy stretch with a plain talking shot.
 
 ## Colour
-- Black, dark greys and white lead.
-- Blue is the anchor: icons, arrows and a faint glow in the backdrop.
-- Green is good. Red is bad: crossed-out words turn red.
-- Change all of these in one place, `C` at the top of `templates.mjs`. The backdrop glow is in `build.mjs`, under `#ground`.
+- Mostly neutrals, with one anchor colour.
+- Good and bad have their own colours, and mean the same thing every time.
+- Text must be easy to read. The build refuses styles with weak contrast.
 
 ## Depth
 - Layers, not 3D models: room, then words or cards, then the speaker in front.
@@ -22,7 +21,7 @@ The default look. Change it to make it yours.
 
 ## Sound
 - A few quiet clicks on key moments, never on every item. They sit about 28 dB or more below the voice.
-- No music by default. Add your own to the finished video.
+- No music is added. Put your own under the finished video.
 
 ## Script
 - Open with claim, problem, promise. No greeting.

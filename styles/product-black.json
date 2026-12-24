@@ -1,0 +1,37 @@
+{
+  "description": "Product launch film. Near-black stage, faint centre glow, rolling letters.",
+  "colors": {
+    "ground": "#030405",
+    "card": "#16191B",
+    "ink": "#FFFFFF",
+    "muted": "#8B9196",
+    "line": "#3B4043",
+    "anchor": "#1D9BF0",
+    "onAnchor": "#FFFFFF",
+    "good": "#30D158",
+    "bad": "#FF5A4F"
+  },
+  "font": "Inter",
+  "weight": 700,
+  "radius": 36,
+  "animation": "medium",
+  "tilt": 0,
+  "reveal": "roll",
+  "glow": 0.12,
+  "glowAt": "50% 50%",
+  "shadow": 0.6,
+  "room": {
+    "blur": 6,
+    "darken": 0.2
+  },
+  "rules": [
+    "Push in on the part being used, then ease back for context.",
+    "Hold still for one to two seconds after every move.",
+    "Follow one person through one task. Leave other features out.",
+    "Use the anchor colour only for what is active.",
+    "End on the payoff, then the name."
+  ],
+  "references": [
+    "product-demo/unknown-introducing-x-numbers"
+  ]
+}

@@ -1,12 +1,12 @@
 {
-  "name": "talking-head-editor",
+  "name": "plan-to-video",
   "version": "0.1.0",
-  "description": "Turn one talking-head recording into an edited YouTube video with Claude Code and HyperFrames",
+  "description": "Make talking-head, faceless and product demo videos from a plan, with Claude Code and HyperFrames",
   "type": "module",
   "private": true,
   "license": "MIT",
   "scripts": {
-    "test": "node build.mjs examples/plan.json --check",
+    "test": "node test.mjs",
     "build": "node build.mjs"
   },
   "dependencies": {

@@ -4,11 +4,17 @@ __pycache__/
 /video/
 
 # your footage and working files stay private
-/plan.json
-/transcript*.json
+/media/
 /broll/
+/plan*.json
+/transcript*.json
+/*.png
+/*.jpg
+/*.jpeg
 *.mp4
 *.mov
 *.mkv
 *.webm
 *.wav
+*.m4a
+/*.mp3

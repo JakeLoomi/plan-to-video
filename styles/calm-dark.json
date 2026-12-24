@@ -1,0 +1,36 @@
+{
+  "description": "Calm and neutral. Dark greys and white, blue anchor.",
+  "colors": {
+    "ground": "#161617",
+    "card": "#2C2C2E",
+    "ink": "#F5F5F7",
+    "muted": "#98989D",
+    "line": "#3A3A3C",
+    "anchor": "#0A84FF",
+    "onAnchor": "#FFFFFF",
+    "good": "#30D158",
+    "bad": "#FF453A"
+  },
+  "font": "Inter",
+  "weight": 700,
+  "radius": 28,
+  "animation": "medium",
+  "tilt": 1,
+  "reveal": "rise",
+  "glow": 0.2,
+  "shadow": 0.37,
+  "room": {
+    "blur": 4,
+    "darken": 0.1
+  },
+  "rules": [
+    "A jump cut or zoom marks one key moment. It is never a rhythm.",
+    "When text is on one side, the camera slides once to make room, then holds.",
+    "Greys and white lead. The anchor colour is for icons, arrows and a faint glow.",
+    "Sounds are a few quiet clicks. No music unless asked."
+  ],
+  "references": [
+    "talking-head/jeff-su-the-only-ai-tools-you-need-12-minute-guide",
+    "talking-head/ali-abdaal-the-skills-behind-financial-freedom"
+  ]
+}

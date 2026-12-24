@@ -1,0 +1,119 @@
+{
+  "format": "demo",
+  "style": "product-black",
+  "source": null,
+  "duration": 16,
+  "scenes": [
+    {
+      "id": "intro",
+      "start": 0,
+      "end": 3,
+      "layout": "title",
+      "items": [
+        {
+          "at": 0.3,
+          "text": "Introducing",
+          "size": "small"
+        },
+        {
+          "at": 0.9,
+          "text": "Tally"
+        }
+      ]
+    },
+    {
+      "id": "walkthrough",
+      "start": 3,
+      "end": 9.5,
+      "layout": "device",
+      "device": "phone",
+      "items": [
+        {
+          "at": 3,
+          "file": "examples/demo/home.svg"
+        },
+        {
+          "at": 4.2,
+          "zoom": 2.1,
+          "to": [
+            0.5,
+            0.36
+          ]
+        },
+        {
+          "at": 5,
+          "zoom": 1.5,
+          "to": [
+            0.5,
+            0.7
+          ]
+        },
+        {
+          "at": 5.6,
+          "tap": [
+            0.5,
+            0.875
+          ],
+          "sound": "click"
+        },
+        {
+          "at": 5.7,
+          "file": "examples/demo/add.svg",
+          "enter": "sheet"
+        },
+        {
+          "at": 6.6,
+          "zoom": 2,
+          "to": [
+            0.5,
+            0.42
+          ]
+        },
+        {
+          "at": 8.3,
+          "zoom": 1
+        }
+      ]
+    },
+    {
+      "id": "with-words",
+      "start": 9.5,
+      "end": 13.5,
+      "layout": "device",
+      "device": "phone",
+      "title": "See the week",
+      "items": [
+        {
+          "at": 9.5,
+          "file": "examples/demo/home.svg"
+        },
+        {
+          "at": 10.4,
+          "text": "Every habit in one place"
+        },
+        {
+          "at": 11.4,
+          "file": "examples/demo/week.svg",
+          "enter": "slide"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "start": 13.5,
+      "end": 16,
+      "layout": "title",
+      "items": [
+        {
+          "at": 13.7,
+          "text": "Tally"
+        },
+        {
+          "at": 14.5,
+          "text": "Count what counts",
+          "size": "small"
+        }
+      ]
+    }
+  ]
+}

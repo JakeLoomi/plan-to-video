@@ -1,0 +1,26 @@
+{
+  "category": {
+    "talking-head": ["speaker", "facecam", "to camera", "webcam"],
+    "commentary": ["reaction", "opinion", "drama", "analysis"],
+    "faceless": ["voiceover", "no face", "narrated"],
+    "product-demo": ["demo", "launch", "saas", "app walkthrough", "promo"],
+    "tutorial": ["how to", "screencast", "walkthrough", "guide"],
+    "documentary": ["essay", "video essay", "story", "investigation"],
+    "podcast": ["interview", "conversation", "clips"],
+    "vlog": ["day in the life", "travel", "lifestyle"],
+    "motion-graphics": ["animation", "kinetic type", "explainer animation"]
+  },
+  "length": { "short-form": ["short", "shorts", "reel", "tiktok"], "mid-form": ["medium length"], "long-form": ["long", "longform"] },
+  "orientation": { "horizontal": ["landscape", "16:9", "youtube"], "vertical": ["portrait", "9:16"], "square": ["1:1"] },
+  "pace": { "slow": ["calm pace", "relaxed"], "steady": ["medium pace"], "fast": ["fast paced", "quick", "energetic", "punchy"] },
+  "purpose": { "learning": ["educational", "education", "teach", "explain", "explainer"], "selling": ["marketing", "ad", "convert"], "entertaining": ["fun", "entertainment"], "inspiring": ["motivational"], "announcing": ["announcement", "introducing", "launch"], "informing": ["news", "update"] },
+  "topic": { "ai": ["artificial intelligence"], "tech": ["software", "gadgets"], "business": ["entrepreneur", "money", "finance"], "productivity": ["habits", "work"], "design": ["creative"], "science": [], "health": ["fitness"], "gaming": ["games"], "culture": ["film", "music"], "food": ["cooking"], "personal": ["self improvement"] },
+  "feel": { "calm": ["quiet", "minimal effects"], "clean": ["minimal", "simple", "apple"], "warm": ["friendly", "cosy"], "bold": ["loud", "strong"], "playful": ["fun", "quirky"], "cinematic": ["film look", "moody"], "premium": ["sleek", "luxury", "polished"], "raw": ["unpolished", "authentic"], "techy": ["futuristic"] },
+  "colour": { "dark": ["black", "dark mode", "night"], "light": ["white", "bright", "light mode"], "warm-tones": ["cream", "orange", "earthy"], "cool-tones": ["blue", "teal"], "monochrome": ["black and white", "grey"], "colourful": ["vibrant", "colorful"], "one-accent": ["single accent", "accent colour"], "neon": ["glow"] },
+  "camera": { "static": ["locked off"], "push-in": ["zoom", "slow zoom", "zoom in"], "jump-cuts": ["jump cut", "cutty"], "multi-angle": ["two cameras"], "handheld": [], "3d-move": ["parallax", "perspective"], "screen-follow": ["follows the cursor", "focus on ui"] },
+  "graphics": { "text-behind-speaker": ["words behind", "depth text"], "cards": ["panels", "tiles"], "charts": ["graph", "data"], "device-mockup": ["phone", "laptop", "mockup", "ui"], "screen-recording": ["screen capture"], "whiteboard": ["drawing", "diagram", "sketch"], "b-roll": ["stock footage", "cutaways"], "captions": ["subtitles"], "kinetic-type": ["animated text", "rolling letters"], "app-icons": ["logos"], "3d-objects": ["blender"], "blurred-background": ["depth of field"] },
+  "transitions": { "hard-cut": ["straight cut"], "morph": ["match cut", "seamless"], "slide": ["push transition"], "fade": ["dissolve"], "zoom-through": ["zoom transition"], "whip": ["whip pan"] },
+  "sound": { "no-music": [], "quiet-music": ["soft music", "lofi"], "driving-music": ["upbeat"], "few-effects": ["subtle sfx"], "many-effects": ["heavy sfx"], "silent": ["no sound"] },
+  "hook": { "claim": ["bold statement"], "question": [], "problem": ["pain point"], "result-first": ["show the result"], "story-open": ["anecdote"], "reveal": ["name reveal", "title reveal"] },
+  "structure": { "list": ["listicle", "tips"], "framework": ["model", "system"], "step-by-step": ["process"], "story": ["narrative"], "comparison": ["versus", "vs"], "feature-tour": ["user flow", "walkthrough"], "single-idea": ["one idea"] }
+}

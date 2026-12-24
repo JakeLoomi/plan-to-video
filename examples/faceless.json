@@ -1,0 +1,121 @@
+{
+  "format": "faceless",
+  "style": "warm-paper",
+  "source": null,
+  "duration": 17,
+  "scenes": [
+    {
+      "id": "open",
+      "start": 0,
+      "end": 3,
+      "layout": "title",
+      "items": [
+        {
+          "at": 0.3,
+          "text": "A short lesson on",
+          "size": "small"
+        },
+        {
+          "at": 0.8,
+          "text": "Saving time"
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "start": 3,
+      "end": 6.5,
+      "layout": "bullets",
+      "title": "Three habits",
+      "items": [
+        {
+          "at": 3.6,
+          "text": "Batch small jobs",
+          "icon": "list"
+        },
+        {
+          "at": 4.4,
+          "text": "Set a timer",
+          "icon": "clock"
+        },
+        {
+          "at": 5.2,
+          "text": "Stop at done",
+          "icon": "check",
+          "color": "good"
+        }
+      ]
+    },
+    {
+      "id": "number",
+      "start": 6.5,
+      "end": 9.5,
+      "layout": "statement",
+      "title": "Per week",
+      "items": [
+        {
+          "at": 6.9,
+          "text": "10 hours",
+          "swap": true,
+          "strike_at": 7.6,
+          "out": 8.1
+        },
+        {
+          "at": 8.2,
+          "text": "6 hours",
+          "swap": true,
+          "color": "good"
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "start": 9.5,
+      "end": 13,
+      "layout": "tiles",
+      "title": "The loop",
+      "connector": "arrow",
+      "items": [
+        {
+          "at": 10,
+          "text": "Plan",
+          "icon": "list"
+        },
+        {
+          "at": 10.7,
+          "text": "Do",
+          "icon": "bolt"
+        },
+        {
+          "at": 11.4,
+          "text": "Review",
+          "icon": "check"
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "start": 13,
+      "end": 15,
+      "broll": {
+        "need": "A calm desk photo or clip",
+        "start": 13,
+        "end": 15,
+        "required": true,
+        "file": null
+      }
+    },
+    {
+      "id": "close",
+      "start": 15,
+      "end": 17,
+      "layout": "title",
+      "items": [
+        {
+          "at": 15.2,
+          "text": "Start small"
+        }
+      ]
+    }
+  ]
+}

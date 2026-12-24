@@ -1,0 +1,93 @@
+{
+  "title": "Skills for financial freedom (working title)",
+  "creator": "Ali Abdaal",
+  "url": null,
+  "category": "talking-head",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "fast"
+    ],
+    "purpose": [
+      "learning",
+      "selling"
+    ],
+    "topic": [
+      "business",
+      "personal"
+    ],
+    "feel": [
+      "warm",
+      "playful"
+    ],
+    "colour": [
+      "light",
+      "warm-tones",
+      "one-accent"
+    ],
+    "camera": [
+      "static",
+      "jump-cuts"
+    ],
+    "graphics": [
+      "text-behind-speaker",
+      "whiteboard",
+      "cards",
+      "b-roll",
+      "blurred-background"
+    ],
+    "transitions": [
+      "hard-cut",
+      "fade"
+    ],
+    "sound": [
+      "quiet-music",
+      "few-effects"
+    ],
+    "hook": [
+      "claim"
+    ],
+    "structure": [
+      "framework",
+      "single-idea"
+    ]
+  },
+  "measured": {
+    "seconds": 894.3,
+    "width": 640,
+    "height": 360,
+    "changes_per_min": 9.5,
+    "words_per_min": 279,
+    "loudness_lufs": -12.9,
+    "palette": [
+      "#211F22",
+      "#433D3C",
+      "#736867",
+      "#9F9699",
+      "#BDB8BA",
+      "#F2EFEC"
+    ]
+  },
+  "notes": {
+    "summary": "Fast, chatty lesson built around one model of business skills, drawn by hand and returned to throughout.",
+    "hook": "Opens on the core claim in the first sentence, then starts drawing the model. The whole model is on screen by 1:10.",
+    "pacing": "Very fast speech at about 280 words a minute with almost no pauses, balanced by long uncut stretches while a diagram is drawn live.",
+    "visuals": "Cream ground with soft waves and one coral accent. Large words sit behind the speaker while the room blurs. Speaker is full screen for over half the video.",
+    "text": "Few words, arriving one at a time. Green and red mark good and bad.",
+    "sound": "Loud, close voice. Background about 17 dB under it. Very few effects.",
+    "script": "Conversational and repetitive on purpose: the core sentence comes back about five times. Named people and simple sums carry the proof."
+  },
+  "borrow": [
+    "Return to one diagram as the spine of the video",
+    "Say the key line several times, full screen",
+    "Put big words behind the speaker for depth"
+  ],
+  "avoid": [
+    "Speaking this fast without on-screen structure to hold on to"
+  ]
+}
