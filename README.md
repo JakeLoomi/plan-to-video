@@ -12,14 +12,43 @@ A free, open source skill that lets your AI make premium videos. Describe what y
 | **Faceless** | A voiceover or script | Titles, lists, steps, numbers and graphs in time with the words |
 | **Product demo** | Screenshots or screen recordings | A launch film with a camera that pushes in on each action |
 
-## How it stays good
+## Why this exists
 
-1. **It draws on references.** `refs.mjs brief` boils the best matches in a shared, tagged library down to one page: how they open, pace, look and sound.
+Good editing is mostly knowledge: when to cut, what to show, when to stay still. That knowledge should not sit behind another monthly bill. If you already pay for an AI agent, it should be able to edit your videos too.
+
+So this gives your AI the knowledge and the tools, in the open, where anyone can improve them.
+
+## How it works
+
+```mermaid
+flowchart LR
+  A[Your recording, script or screens] --> B[Find matching references]
+  L[(Shared library)] --> B
+  B --> C[Plan the story: words, picture, edit, music]
+  C --> D[Check the plan]
+  D --> E{You approve?}
+  E -- change it --> C
+  E -- yes --> F[Build and render on your computer]
+  F --> G[Your feedback]
+  G -- rules, styles, references --> L
+```
+
+1. **It draws on references.** Your AI searches a tagged library of notes on videos that work, and reads only the few that fit.
 2. **It plans the whole film at once.** Script, picture, edit and music sit on one timeline, so they build and turn together. See [docs/STORY.md](docs/STORY.md).
-3. **It checks itself.** `review.mjs` stops the usual signs of a lazy video: blank screens, text gone too soon, restless cameras, graphs with no source.
-4. **It learns.** Every weak moment becomes a rule, a style note or a reference, so the next video starts further ahead.
+3. **It checks itself.** `review.mjs` flags the usual signs of a lazy video: blank screens, text gone too soon, restless cameras, graphs with no source.
+4. **You decide.** Nothing renders until you approve the plan, and you ask for changes in plain words.
 
-It stays lean on purpose: a few small scripts, one plan file, and knowledge loaded only when needed.
+**Does it train an AI?** No. Your AI model stays the same. It gets better notes to work from, a bit like giving an editor a better reference shelf. That means an improvement helps everyone as soon as it is merged, with any capable AI, and nobody's footage is collected.
+
+## Goals
+
+- **Become the best video editor you can run with one AI subscription.** It is not there yet.
+- **Many styles, not one look.** Talking head, faceless and product demos today. More as people add them.
+- **Premium, not slop.** Every weak result should become a rule, a style note or a reference, so it does not happen twice.
+- **Lean.** A few small scripts, one plan file, and knowledge loaded only when needed, however large the library grows.
+- **Free and open.** No account, no paid tier, no footage uploaded to us.
+
+You can help without writing code: [add a video worth learning from](CONTRIBUTING.md), or report a result that looks cheap.
 
 ## Set up
 
