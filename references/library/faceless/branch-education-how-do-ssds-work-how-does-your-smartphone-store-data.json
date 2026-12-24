@@ -1,0 +1,133 @@
+{
+  "title": "How do SSDs Work? | How does your Smartphone store data? |  Insanely Complex Nanoscopic Structures!",
+  "creator": "Branch Education",
+  "url": "https://www.youtube.com/watch?v=5Mh3o886qpg",
+  "category": "faceless",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "learning"
+    ],
+    "topic": [
+      "tech",
+      "science"
+    ],
+    "feel": [
+      "techy",
+      "clean"
+    ],
+    "colour": [
+      "dark",
+      "colourful"
+    ],
+    "camera": [
+      "3d-move"
+    ],
+    "graphics": [
+      "3d-objects",
+      "diagram"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "problem"
+    ],
+    "structure": [
+      "step-by-step",
+      "framework"
+    ]
+  },
+  "measured": {
+    "seconds": 1074,
+    "width": 1920,
+    "height": 1080,
+    "changes_per_min": null,
+    "words_per_min": 143,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 6421557,
+    "usual": 526500,
+    "subscribers": 2790000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "an everyday mystery inside your phone"
+    ],
+    [
+      12,
+      "step",
+      "one picture becomes numbers"
+    ],
+    [
+      30,
+      "step",
+      "one memory cell holds three bits"
+    ],
+    [
+      45,
+      "step",
+      "cells stack into strings and pages"
+    ],
+    [
+      59,
+      "proof",
+      "quick recap, then how it is controlled"
+    ],
+    [
+      67,
+      "step",
+      "sums on a small example"
+    ],
+    [
+      73,
+      "turn",
+      "the real chip is vastly larger"
+    ],
+    [
+      83,
+      "payoff",
+      "the whole chip seen at once"
+    ],
+    [
+      90,
+      "close",
+      "watch again for the notes"
+    ]
+  ],
+  "notes": {
+    "summary": "Dives inside a storage chip with detailed 3D cutaways, zooming from phone to single memory cell and back out.",
+    "hook": "Everyone holds thousands of photos in one hand and has no idea how. The outside tells us little, so it opens the thing up.",
+    "pacing": "Steady at about 145 words a minute, with regular recaps before each jump in scale.",
+    "visuals": "One 3D world from start to finish. The camera zooms from object to component to cell, and parts keep the same colours.",
+    "text": "Labels sit beside the part they name. Side notes are kept in a fixed corner so they can be ignored.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Follows a single photo being saved. Explains one cell fully, then repeats it into strings, pages and blocks."
+  },
+  "borrow": [
+    "Explain one unit completely, then multiply it",
+    "Keep every part the same colour all the way through",
+    "Recap before changing scale",
+    "Follow one real example from start to end"
+  ],
+  "avoid": [
+    "Many labels on screen at once",
+    "Ending with several minutes of channel talk"
+  ]
+}

@@ -61,7 +61,7 @@ Tagged notes on videos worth learning from, built by everyone who uses this. Whe
 node refs.mjs brief "fast educational talking head, dark"
 ```
 
-It is small today. [Add one](CONTRIBUTING.md): it takes a link and a few tags.
+It has 23 videos so far, 20 of them outliers that did 3 to 30 times better than usual for their channel. [Add one](CONTRIBUTING.md): it takes a link and a few tags.
 
 ## Do it by hand
 

@@ -1,0 +1,120 @@
+{
+  "title": "Parasite's Perfect Montage",
+  "creator": "Nerdwriter1",
+  "url": "https://www.youtube.com/watch?v=ma1rD2OP85c",
+  "category": "faceless",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "slow"
+    ],
+    "purpose": [
+      "learning",
+      "inspiring"
+    ],
+    "topic": [
+      "film"
+    ],
+    "feel": [
+      "cinematic",
+      "premium"
+    ],
+    "colour": [
+      "dark",
+      "warm-tones"
+    ],
+    "camera": [
+      "not-studied"
+    ],
+    "graphics": [
+      "archive-footage",
+      "captions"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "claim"
+    ],
+    "structure": [
+      "single-idea"
+    ]
+  },
+  "measured": {
+    "seconds": 487,
+    "width": 1920,
+    "height": 804,
+    "changes_per_min": null,
+    "words_per_min": 125,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 6768255,
+    "usual": 640000,
+    "subscribers": 3240000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "a filmmaker obsessed with rhythm"
+    ],
+    [
+      14,
+      "context",
+      "where the sequence sits in the story"
+    ],
+    [
+      26,
+      "proof",
+      "watching camera and music move together"
+    ],
+    [
+      42,
+      "step",
+      "how a montage bends time"
+    ],
+    [
+      63,
+      "step",
+      "the editor's invisible fixes"
+    ],
+    [
+      80,
+      "payoff",
+      "the sequence is about control"
+    ],
+    [
+      90,
+      "close",
+      "sponsor"
+    ]
+  ],
+  "notes": {
+    "summary": "Close reading of one five-minute film sequence, showing how rhythm itself tells the story.",
+    "hook": "Says the director is obsessed with rhythm, then lets that rhythm be felt before explaining it.",
+    "pacing": "Slow, about 125 words a minute, with long stretches given to the film.",
+    "visuals": "The sequence itself, with small shot numbers in the corner so the viewer can count along.",
+    "text": "Only shot numbers and the film's own subtitles.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Moves from what happens, to how it is shot, to how time is bent, to who edited it, and finally to what it means."
+  },
+  "borrow": [
+    "Study one small thing very closely",
+    "Number the shots so viewers can follow",
+    "Save the meaning for last, after the craft"
+  ],
+  "avoid": [
+    "Explaining over a moment that should be felt first"
+  ]
+}

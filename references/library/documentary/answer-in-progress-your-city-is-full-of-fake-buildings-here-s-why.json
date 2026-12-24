@@ -1,0 +1,134 @@
+{
+  "title": "your city is full of fake buildings, here's why",
+  "creator": "Answer in Progress",
+  "url": "https://www.youtube.com/watch?v=BeJqgI6rw9k",
+  "category": "documentary",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "entertaining",
+      "learning"
+    ],
+    "topic": [
+      "culture",
+      "design",
+      "history"
+    ],
+    "feel": [
+      "playful",
+      "warm",
+      "raw"
+    ],
+    "colour": [
+      "colourful"
+    ],
+    "camera": [
+      "handheld"
+    ],
+    "graphics": [
+      "b-roll",
+      "maps",
+      "captions"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "reveal"
+    ],
+    "structure": [
+      "investigation"
+    ]
+  },
+  "measured": {
+    "seconds": 724,
+    "width": 1920,
+    "height": 1080,
+    "changes_per_min": null,
+    "words_per_min": 174,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 6994067,
+    "usual": 789500,
+    "subscribers": 1700000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "this building is not real"
+    ],
+    [
+      14,
+      "context",
+      "an urban legend that turns out true"
+    ],
+    [
+      19,
+      "step",
+      "friends start searching in other cities"
+    ],
+    [
+      31,
+      "step",
+      "what counts as a fake building"
+    ],
+    [
+      37,
+      "payoff",
+      "what is hidden inside"
+    ],
+    [
+      49,
+      "turn",
+      "but why disguise it at all?"
+    ],
+    [
+      55,
+      "step",
+      "a side trip into history"
+    ],
+    [
+      78,
+      "payoff",
+      "two theories"
+    ],
+    [
+      90,
+      "close",
+      "a case for good design"
+    ]
+  ],
+  "notes": {
+    "summary": "Friends in several cities hunt for buildings that only pretend to be buildings.",
+    "hook": "This building is not real. The most surprising line comes first, on location.",
+    "pacing": "About 175 words a minute, with phone calls, dead ends and jokes used as rests.",
+    "visuals": "Handheld city walks with a bright outline drawn around the fake building, and calmer studio parts.",
+    "text": "Place names in the corner so the viewer always knows where they are.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "What is it, what is inside, why hide it. The first two are answered by halfway, and the harder why carries the rest."
+  },
+  "borrow": [
+    "Answer the first question by halfway and open a better one",
+    "Outline the thing you want people to notice",
+    "Keep the dead ends if they are funny",
+    "End on the exact words of the opening, changed"
+  ],
+  "avoid": [
+    "A sponsor in the first minute, before the story has started"
+  ]
+}

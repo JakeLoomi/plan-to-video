@@ -1,0 +1,125 @@
+{
+  "title": "Jackie Chan - How to Do Action Comedy",
+  "creator": "Every Frame a Painting",
+  "url": "https://www.youtube.com/watch?v=Z1PCtIaM_GQ",
+  "category": "faceless",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "learning",
+      "entertaining"
+    ],
+    "topic": [
+      "film"
+    ],
+    "feel": [
+      "clean",
+      "playful"
+    ],
+    "colour": [
+      "colourful"
+    ],
+    "camera": [
+      "not-studied"
+    ],
+    "graphics": [
+      "archive-footage"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "claim"
+    ],
+    "structure": [
+      "list",
+      "comparison"
+    ]
+  },
+  "measured": {
+    "seconds": 544,
+    "width": 1920,
+    "height": 1080,
+    "changes_per_min": null,
+    "words_per_min": 155,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 25429253,
+    "usual": 1800000,
+    "subscribers": 2270000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "two genres, one master"
+    ],
+    [
+      8,
+      "step",
+      "always start as the underdog"
+    ],
+    [
+      22,
+      "step",
+      "clear framing"
+    ],
+    [
+      35,
+      "proof",
+      "the same stunt done well and badly"
+    ],
+    [
+      39,
+      "turn",
+      "why others do not do this: time"
+    ],
+    [
+      49,
+      "step",
+      "rhythm the audience can feel"
+    ],
+    [
+      72,
+      "step",
+      "showing pain"
+    ],
+    [
+      81,
+      "payoff",
+      "a finish that has been earned"
+    ]
+  ],
+  "notes": {
+    "summary": "Video essay that explains one performer's craft in nine rules, each proven by a film clip.",
+    "hook": "Claims others do action or comedy, but one person combines them, then promises to show how.",
+    "pacing": "Steady speech with clips left to play in full, so jokes and hits land by themselves.",
+    "visuals": "Only film clips. Good and weak versions of the same idea are shown one after the other.",
+    "text": "None needed; film names are moved to captions so the picture stays clean.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "A numbered list that builds: setting, clarity, reaction, rhythm, editing, pain, and last the reward for the audience."
+  },
+  "borrow": [
+    "Prove every point with a clip, then a counter-example",
+    "Order a list so the last point is the emotional one",
+    "Stop talking when the clip makes the point"
+  ],
+  "avoid": [
+    "Using clips without checking rights and fair use",
+    "A list where items could swap places"
+  ]
+}

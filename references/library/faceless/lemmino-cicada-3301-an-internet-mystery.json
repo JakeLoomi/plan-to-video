@@ -1,0 +1,117 @@
+{
+  "title": "Cicada 3301: An Internet Mystery",
+  "creator": "LEMMiNO",
+  "url": "https://www.youtube.com/watch?v=I2O7blSSzpI",
+  "category": "faceless",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "slow"
+    ],
+    "purpose": [
+      "entertaining",
+      "informing"
+    ],
+    "topic": [
+      "history",
+      "tech"
+    ],
+    "feel": [
+      "cinematic",
+      "premium",
+      "calm"
+    ],
+    "colour": [
+      "dark",
+      "monochrome",
+      "one-accent"
+    ],
+    "camera": [
+      "not-studied"
+    ],
+    "graphics": [
+      "documents",
+      "3d-objects",
+      "maps"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "story-open",
+      "question"
+    ],
+    "structure": [
+      "investigation",
+      "story"
+    ]
+  },
+  "measured": {
+    "seconds": 1073,
+    "width": 1920,
+    "height": 1080,
+    "changes_per_min": null,
+    "words_per_min": 139,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 43760072,
+    "usual": 5150000,
+    "subscribers": 5930000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "a strange message appears"
+    ],
+    [
+      5,
+      "step",
+      "clues lead from one place to the next"
+    ],
+    [
+      30,
+      "turn",
+      "it was only the beginning: a second round"
+    ],
+    [
+      43,
+      "step",
+      "a third round, harder still"
+    ],
+    [
+      58,
+      "payoff",
+      "who made it, and what is really known"
+    ]
+  ],
+  "notes": {
+    "summary": "Patient retelling of an unsolved internet puzzle, almost entirely in greys with rare touches of red.",
+    "hook": "Shows the original message as it appeared, then follows the first people who tried to solve it.",
+    "pacing": "About 140 words a minute. Clues are given time to be read before they are solved.",
+    "visuals": "Letters, books and screens float as objects in a dark empty space. Colour is so rare that red always means something.",
+    "text": "The clues are the text. They stay on screen long enough to try them yourself.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Three rounds of puzzles, each ending with the feeling that it is over, then reopening. The last part weighs who was behind it."
+  },
+  "borrow": [
+    "Let the viewer try the clue before solving it",
+    "End a section as if it is over, then reopen it",
+    "Keep colour for the one thing that matters",
+    "Separate what is known from what is guessed"
+  ],
+  "avoid": [
+    "Promising an answer that does not exist"
+  ]
+}

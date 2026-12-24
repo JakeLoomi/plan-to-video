@@ -1,0 +1,125 @@
+{
+  "title": "world's shortest UI/UX design course",
+  "creator": "Juxtopposed",
+  "url": "https://www.youtube.com/watch?v=wIuVvCuiJhU",
+  "category": "faceless",
+  "tags": {
+    "length": [
+      "mid-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "fast"
+    ],
+    "purpose": [
+      "learning"
+    ],
+    "topic": [
+      "design",
+      "tech"
+    ],
+    "feel": [
+      "clean",
+      "playful",
+      "techy"
+    ],
+    "colour": [
+      "dark",
+      "monochrome",
+      "one-accent"
+    ],
+    "camera": [
+      "not-studied"
+    ],
+    "graphics": [
+      "kinetic-type",
+      "screen-recording",
+      "diagram",
+      "app-icons"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "problem"
+    ],
+    "structure": [
+      "step-by-step"
+    ]
+  },
+  "measured": {
+    "seconds": 412,
+    "width": 3840,
+    "height": 2160,
+    "changes_per_min": null,
+    "words_per_min": 194,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 2231023,
+    "usual": 227000,
+    "subscribers": 476000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "you know the tool, not the job"
+    ],
+    [
+      5,
+      "context",
+      "the real project to be built"
+    ],
+    [
+      8,
+      "step",
+      "map the user's journey"
+    ],
+    [
+      13,
+      "step",
+      "rough screens"
+    ],
+    [
+      34,
+      "step",
+      "colours, type and components"
+    ],
+    [
+      67,
+      "step",
+      "putting the design together"
+    ],
+    [
+      88,
+      "payoff",
+      "the finished site is live"
+    ]
+  ],
+  "notes": {
+    "summary": "A whole design course in seven minutes: fast steps, one real project, jokes in the gaps.",
+    "hook": "Names the viewer's exact gap: you know the tool, but not what to do with it. Then starts at once.",
+    "pacing": "Fast at about 195 words a minute. Pictures change almost every sentence, with quick jokes as rests.",
+    "visuals": "Black stage with one element at a time: a word, a diagram, a real screen. White type and one bright green.",
+    "text": "Single words or step names, large and centred. Fonts and colours are shown as themselves.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Each step is applied to the same real website, which is finished and usable by the end."
+  },
+  "borrow": [
+    "Build one real thing across the whole lesson",
+    "One element at a time on a plain stage",
+    "Show the thing named: a font in that font",
+    "Use a quick joke as a rest"
+  ],
+  "avoid": [
+    "Copying the density without the jokes that give relief"
+  ]
+}

@@ -11,6 +11,7 @@ description: Study a video and add it to the shared reference library with tags.
 4. Watch it: view frames across the whole video, look closely at the first 15 seconds, and read the transcript.
 5. Replace every TODO. `node refs.mjs tags` lists the choices. Use one to four tags per group and only what you saw or measured. For `pace`, weigh `changes_per_min` and `words_per_min` together.
    Write notes in your own words, under 600 characters each. No transcript text, no frames. `borrow` and `avoid` should be usable by an editor.
+   Could not see or hear something? Use the tag `not-studied` on its own for that group, and start the note with "Not studied". Never guess.
    Add `shape`, the story in 4 to 9 lines: `[percent, role, what happens]`, with the roles in `docs/STORY.md`. In `notes.sound`, say what the music does at the turn and payoff, not only how it sounds.
    For a public video, add `reach`: `{"views", "usual", "subscribers", "checked": "YYYY-MM-DD"}`.
 6. `node refs.mjs check`, then `node refs.mjs search` with words a user might say, and confirm the entry comes up.

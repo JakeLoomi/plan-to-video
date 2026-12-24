@@ -1,0 +1,136 @@
+{
+  "title": "The Hunt for the King of the Dark Web",
+  "creator": "fern",
+  "url": "https://www.youtube.com/watch?v=gq01C2kjMiM",
+  "category": "faceless",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "entertaining",
+      "informing"
+    ],
+    "topic": [
+      "tech",
+      "history"
+    ],
+    "feel": [
+      "cinematic",
+      "premium",
+      "bold"
+    ],
+    "colour": [
+      "dark",
+      "monochrome",
+      "one-accent"
+    ],
+    "camera": [
+      "3d-move"
+    ],
+    "graphics": [
+      "3d-objects",
+      "maps",
+      "documents"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "story-open"
+    ],
+    "structure": [
+      "investigation",
+      "story"
+    ]
+  },
+  "measured": {
+    "seconds": 1130,
+    "width": 3840,
+    "height": 1920,
+    "changes_per_min": null,
+    "words_per_min": 157,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 17204893,
+    "usual": 2200000,
+    "subscribers": 5800000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "the arrest, seen before it is explained"
+    ],
+    [
+      6,
+      "context",
+      "how these markets grew"
+    ],
+    [
+      19,
+      "context",
+      "the biggest one and its owner"
+    ],
+    [
+      36,
+      "step",
+      "investigators get nowhere"
+    ],
+    [
+      42,
+      "turn",
+      "one forgotten email gives him away"
+    ],
+    [
+      54,
+      "step",
+      "watching his life abroad"
+    ],
+    [
+      66,
+      "step",
+      "a second market is quietly taken over"
+    ],
+    [
+      80,
+      "payoff",
+      "back to the morning of the arrest"
+    ],
+    [
+      94,
+      "close",
+      "another market is already open"
+    ]
+  ],
+  "notes": {
+    "summary": "True crime documentary with faceless 3D figures, tracing the hunt for a dark web boss.",
+    "hook": "Starts in the final minutes: a man feels safe, a car hits his gate, he runs outside. Then goes back to the start.",
+    "pacing": "Steady at about 155 words a minute in short, present-tense sentences.",
+    "visuals": "Plain white mannequin figures in realistic dark sets, so no actor or likeness is needed. Black and white maps join the places.",
+    "text": "Names, places and dates only, placed inside the scene.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "The same morning opens and closes the hunt. In between, one small mistake turns a hopeless case."
+  },
+  "borrow": [
+    "Open on the climax, stop, and return to it near the end",
+    "Use blank figures to stage real events respectfully",
+    "Put the turning clue around the middle",
+    "Write in the present tense"
+  ],
+  "avoid": [
+    "Dramatising details the sources do not support"
+  ]
+}

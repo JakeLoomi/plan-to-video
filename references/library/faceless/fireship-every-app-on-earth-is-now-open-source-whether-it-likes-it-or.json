@@ -1,0 +1,122 @@
+{
+  "title": "Every app on Earth is now open source... whether it likes it or not",
+  "creator": "Fireship",
+  "url": "https://www.youtube.com/watch?v=wajoP_5Cpw8",
+  "category": "faceless",
+  "tags": {
+    "length": [
+      "mid-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "fast"
+    ],
+    "purpose": [
+      "informing",
+      "entertaining"
+    ],
+    "topic": [
+      "tech",
+      "ai"
+    ],
+    "feel": [
+      "playful",
+      "raw",
+      "techy"
+    ],
+    "colour": [
+      "dark",
+      "colourful"
+    ],
+    "camera": [
+      "not-studied"
+    ],
+    "graphics": [
+      "screen-recording",
+      "b-roll",
+      "app-icons",
+      "documents"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "claim",
+      "story-open"
+    ],
+    "structure": [
+      "story",
+      "comparison"
+    ]
+  },
+  "measured": {
+    "seconds": 355,
+    "width": 1920,
+    "height": 1080,
+    "changes_per_min": null,
+    "words_per_min": 205,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 6804525,
+    "usual": 1950000,
+    "subscribers": 4360000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "one annoyed developer rebuilds an entire suite"
+    ],
+    [
+      12,
+      "promise",
+      "is this the end for paid software?"
+    ],
+    [
+      21,
+      "turn",
+      "the clones are not good enough yet"
+    ],
+    [
+      44,
+      "step",
+      "so take apart the original instead"
+    ],
+    [
+      72,
+      "payoff",
+      "a small version with only what he needs"
+    ],
+    [
+      85,
+      "close",
+      "sponsor"
+    ]
+  ],
+  "notes": {
+    "summary": "Tech news as rapid comedy: a wild claim, a fair test, then a hands-on try.",
+    "hook": "A developer got so annoyed that he rebuilt the product himself. The second line raises it: you could do this too.",
+    "pacing": "Very fast at about 205 words a minute, with a new picture for nearly every phrase.",
+    "visuals": "Real pages, icons and code mixed with stock clips and film posters used as jokes.",
+    "text": "Real headlines and interfaces rather than designed titles.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Hype, then an honest check of what does not work, then a practical project of his own."
+  },
+  "borrow": [
+    "Test the hype honestly after selling it",
+    "Use a visual joke to land a fact",
+    "Show the real page, not a description"
+  ],
+  "avoid": [
+    "Jokes about groups of people",
+    "This speed for a first lesson"
+  ]
+}

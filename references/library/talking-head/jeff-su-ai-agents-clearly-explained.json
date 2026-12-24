@@ -1,0 +1,126 @@
+{
+  "title": "AI Agents, Clearly Explained",
+  "creator": "Jeff Su",
+  "url": "https://www.youtube.com/watch?v=FwOTs4UxQS4",
+  "category": "talking-head",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "learning"
+    ],
+    "topic": [
+      "ai",
+      "tech"
+    ],
+    "feel": [
+      "clean",
+      "techy",
+      "playful"
+    ],
+    "colour": [
+      "dark",
+      "one-accent"
+    ],
+    "camera": [
+      "static"
+    ],
+    "graphics": [
+      "diagram",
+      "cards",
+      "app-icons",
+      "text-behind-speaker"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "problem"
+    ],
+    "structure": [
+      "framework",
+      "step-by-step",
+      "comparison"
+    ]
+  },
+  "measured": {
+    "seconds": 609,
+    "width": 3840,
+    "height": 2160,
+    "changes_per_min": null,
+    "words_per_min": 167,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 6029121,
+    "usual": 388000,
+    "subscribers": 1980000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "a buzzword everyone repeats"
+    ],
+    [
+      4,
+      "promise",
+      "three levels, no technical background needed"
+    ],
+    [
+      11,
+      "step",
+      "level 1: it only answers"
+    ],
+    [
+      22,
+      "step",
+      "level 2: it follows a path you set"
+    ],
+    [
+      54,
+      "turn",
+      "level 3: replace the human decision"
+    ],
+    [
+      77,
+      "proof",
+      "a real agent at work"
+    ],
+    [
+      90,
+      "payoff",
+      "all three side by side"
+    ]
+  ],
+  "notes": {
+    "summary": "Explains AI agents in three levels, growing one simple diagram from input to output.",
+    "hook": "A burst of people saying the same buzzword, then: most explanations are too technical or too basic. This one is for you.",
+    "pacing": "About 165 words a minute. Each level ends with traits to remember before moving on.",
+    "visuals": "Dark dotted background with one box and arrows that gain a part at each level. The speaker shrinks into the diagram when it leads.",
+    "text": "Short labels and one key line per level.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Each level breaks in a way that makes the next one necessary. The key change is who makes the decisions."
+  },
+  "borrow": [
+    "Let each level fail so the next is needed",
+    "Grow one diagram instead of making new ones",
+    "Say exactly who the video is for",
+    "Finish with all levels side by side"
+  ],
+  "avoid": [
+    "Explaining terms the viewer does not need yet"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "title": "I learned a system for remembering everything",
+  "creator": "Matt D'Avella",
+  "url": "https://www.youtube.com/watch?v=Rvey9g0VgY0",
+  "category": "talking-head",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "fast"
+    ],
+    "purpose": [
+      "learning",
+      "inspiring"
+    ],
+    "topic": [
+      "productivity",
+      "personal"
+    ],
+    "feel": [
+      "calm",
+      "warm",
+      "cinematic"
+    ],
+    "colour": [
+      "warm-tones"
+    ],
+    "camera": [
+      "static",
+      "multi-angle"
+    ],
+    "graphics": [
+      "b-roll",
+      "object-in-hand",
+      "diagram"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "problem",
+      "claim"
+    ],
+    "structure": [
+      "story"
+    ]
+  },
+  "measured": {
+    "seconds": 649,
+    "width": 3840,
+    "height": 2160,
+    "changes_per_min": null,
+    "words_per_min": 203,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 11631148,
+    "usual": 524500,
+    "subscribers": 4060000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "a wish, and an honest weakness"
+    ],
+    [
+      5,
+      "proof",
+      "test yourself: five facts from a book"
+    ],
+    [
+      14,
+      "step",
+      "finds someone who has solved it"
+    ],
+    [
+      26,
+      "step",
+      "the expert's system"
+    ],
+    [
+      40,
+      "step",
+      "tries it on a real book"
+    ],
+    [
+      72,
+      "turn",
+      "it is slow, and that is the point"
+    ],
+    [
+      81,
+      "payoff",
+      "what the cards became"
+    ]
+  ],
+  "notes": {
+    "summary": "He tries an expert's note system himself, so the lesson arrives as an experiment rather than advice.",
+    "hook": "Imagine remembering everything you read. I certainly cannot. A wish, then an honest weakness.",
+    "pacing": "Speech is quick at about 200 words a minute, but hands, paper and quiet rooms make it feel calm.",
+    "visuals": "Soft light, desk, books and close-ups of writing. Simple cards on a dark background sum up the system.",
+    "text": "Rare: a system name and its few steps.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Problem, expert, method, trying it for real, doubts, then an honest result."
+  },
+  "borrow": [
+    "Test the advice on yourself, on camera",
+    "Ask the viewer to try and fail in the first minute",
+    "Close-ups of hands doing the work"
+  ],
+  "avoid": [
+    "A sponsor break just before the result"
+  ]
+}

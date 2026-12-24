@@ -1,0 +1,118 @@
+{
+  "title": "What If We Turned On Voyager 1’s Camera?",
+  "creator": "Primal Space",
+  "url": "https://www.youtube.com/watch?v=yCkM6XEsrRo",
+  "category": "faceless",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "learning",
+      "informing"
+    ],
+    "topic": [
+      "science",
+      "tech",
+      "history"
+    ],
+    "feel": [
+      "clean",
+      "calm"
+    ],
+    "colour": [
+      "colourful",
+      "cool-tones"
+    ],
+    "camera": [
+      "not-studied"
+    ],
+    "graphics": [
+      "3d-objects",
+      "diagram"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "question"
+    ],
+    "structure": [
+      "investigation",
+      "single-idea"
+    ]
+  },
+  "measured": {
+    "seconds": 575,
+    "width": 3840,
+    "height": 2160,
+    "changes_per_min": null,
+    "words_per_min": 172,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 7199363,
+    "usual": 1026500,
+    "subscribers": 1950000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "a famous photo, then darkness"
+    ],
+    [
+      15,
+      "step",
+      "how the camera works"
+    ],
+    [
+      53,
+      "step",
+      "how a picture gets home"
+    ],
+    [
+      64,
+      "turn",
+      "why it was switched off"
+    ],
+    [
+      73,
+      "proof",
+      "the power is running out"
+    ],
+    [
+      82,
+      "payoff",
+      "what it would see today"
+    ]
+  ],
+  "notes": {
+    "summary": "Answers one what-if question about a distant spacecraft with simple models on flat colour.",
+    "hook": "A famous photo, then the surprise: the camera was switched off 34 minutes later. Why, and what if we turned it on?",
+    "pacing": "About 170 words a minute, with each part explained by a single clear animation.",
+    "visuals": "Simple 3D models on a flat bright background for how things work, dark space for the story.",
+    "text": "A few large part names next to the part.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "The title question is held to the end. Each section answers a smaller question that is needed first."
+  },
+  "borrow": [
+    "Turn the topic into one what-if question",
+    "Hold the title's answer until the end, but answer smaller ones on the way",
+    "Flat colour for explaining, dark for story"
+  ],
+  "avoid": [
+    "A long technical section in the middle with no new question"
+  ]
+}

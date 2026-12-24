@@ -1,0 +1,131 @@
+{
+  "title": "Segmented Displays",
+  "creator": "Posy",
+  "url": "https://www.youtube.com/watch?v=RTB5XhjbgZA",
+  "category": "faceless",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "slow"
+    ],
+    "purpose": [
+      "learning",
+      "entertaining"
+    ],
+    "topic": [
+      "design",
+      "tech",
+      "history"
+    ],
+    "feel": [
+      "calm",
+      "playful",
+      "clean"
+    ],
+    "colour": [
+      "dark",
+      "colourful",
+      "one-accent"
+    ],
+    "camera": [
+      "not-studied"
+    ],
+    "graphics": [
+      "diagram",
+      "object-in-hand",
+      "b-roll"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "reveal"
+    ],
+    "structure": [
+      "single-idea"
+    ]
+  },
+  "measured": {
+    "seconds": 835,
+    "width": 3840,
+    "height": 2160,
+    "changes_per_min": null,
+    "words_per_min": 103,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 7352411,
+    "usual": 276500,
+    "subscribers": 472000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "an object you see daily and never notice"
+    ],
+    [
+      4,
+      "context",
+      "it was invented several times"
+    ],
+    [
+      8,
+      "step",
+      "the common design, and its flaws"
+    ],
+    [
+      17,
+      "step",
+      "small improvements one by one"
+    ],
+    [
+      39,
+      "step",
+      "diagonals and harder shapes"
+    ],
+    [
+      57,
+      "turn",
+      "drops the usual design for stranger ones"
+    ],
+    [
+      66,
+      "step",
+      "letters and complex shapes"
+    ],
+    [
+      81,
+      "payoff",
+      "a new design of his own"
+    ]
+  ],
+  "notes": {
+    "summary": "A quiet love letter to number displays, going far deeper into one tiny subject than anyone expects.",
+    "hook": "Simply defines the everyday object, says it is around you more than you realise, and shows real devices in close-up.",
+    "pacing": "About 100 words a minute. Long silent stretches let designs play out on screen.",
+    "visuals": "Macro shots of real clocks and appliances, then large clean redraws on flat black, blue or orange. States upfront that no stock footage is used.",
+    "text": "Almost none. The subject is itself made of digits, so examples do the work.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Starts with the common design, finds its flaws, then improves it one tweak at a time until it becomes something new. Dry humour throughout."
+  },
+  "borrow": [
+    "Pick a subject so small that nobody else has covered it",
+    "Film the real object close up before drawing it",
+    "Improve one thing step by step on screen",
+    "Give each section its own flat background colour"
+  ],
+  "avoid": [
+    "This pace for news or anything urgent"
+  ]
+}

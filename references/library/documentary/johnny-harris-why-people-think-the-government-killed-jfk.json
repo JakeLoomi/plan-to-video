@@ -1,0 +1,126 @@
+{
+  "title": "Why People Think The Government Killed JFK",
+  "creator": "Johnny Harris",
+  "url": "https://www.youtube.com/watch?v=2r5eKpptixo",
+  "category": "documentary",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "informing",
+      "entertaining"
+    ],
+    "topic": [
+      "history",
+      "culture"
+    ],
+    "feel": [
+      "cinematic",
+      "raw",
+      "premium"
+    ],
+    "colour": [
+      "dark",
+      "warm-tones",
+      "one-accent"
+    ],
+    "camera": [
+      "static",
+      "multi-angle"
+    ],
+    "graphics": [
+      "documents",
+      "archive-footage",
+      "captions"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "question",
+      "story-open"
+    ],
+    "structure": [
+      "investigation"
+    ]
+  },
+  "measured": {
+    "seconds": 1697,
+    "width": 3840,
+    "height": 2160,
+    "changes_per_min": null,
+    "words_per_min": 172,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 18100218,
+    "usual": 3700000,
+    "subscribers": 8040000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "a cover-up in the government's own papers"
+    ],
+    [
+      7,
+      "context",
+      "the man and the moment"
+    ],
+    [
+      13,
+      "step",
+      "the day itself"
+    ],
+    [
+      18,
+      "step",
+      "the official investigation"
+    ],
+    [
+      49,
+      "turn",
+      "what was held back, and why"
+    ],
+    [
+      57,
+      "step",
+      "why doubt grew"
+    ],
+    [
+      90,
+      "close",
+      "secrecy itself feeds theories"
+    ]
+  ],
+  "notes": {
+    "summary": "Takes a famous theory seriously by asking why people believe it, using the original papers.",
+    "hook": "Real voices and documents collide, then the question that has been asked for 60 years.",
+    "pacing": "About 170 words a minute, slower when a document is on screen.",
+    "visuals": "Paper texture, highlighted lines, taped photos and old film. The host sits in a dim, warm room.",
+    "text": "Official documents with the key phrase marked. Yellow type for spoken archive audio.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Tells the official story fully and fairly first, then shows where it was hidden or doubted. Ends on trust rather than a culprit."
+  },
+  "borrow": [
+    "Highlight the exact line in the real document",
+    "Give the official version its best case first",
+    "Ask why people believe, not only what is true"
+  ],
+  "avoid": [
+    "Hinting at a conclusion the evidence does not support"
+  ]
+}

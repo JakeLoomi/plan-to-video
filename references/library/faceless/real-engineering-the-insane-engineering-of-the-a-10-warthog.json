@@ -1,0 +1,134 @@
+{
+  "title": "The Insane Engineering of the A-10 Warthog",
+  "creator": "Real Engineering",
+  "url": "https://www.youtube.com/watch?v=wk6Qr6OO5Xo",
+  "category": "faceless",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "learning",
+      "informing"
+    ],
+    "topic": [
+      "tech",
+      "history"
+    ],
+    "feel": [
+      "cinematic",
+      "techy"
+    ],
+    "colour": [
+      "cool-tones"
+    ],
+    "camera": [
+      "not-studied"
+    ],
+    "graphics": [
+      "3d-objects",
+      "archive-footage",
+      "maps",
+      "b-roll"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "problem",
+      "story-open"
+    ],
+    "structure": [
+      "story",
+      "single-idea"
+    ]
+  },
+  "measured": {
+    "seconds": 987,
+    "width": 1920,
+    "height": 1080,
+    "changes_per_min": null,
+    "words_per_min": 157,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 19191103,
+    "usual": 1750000,
+    "subscribers": 5130000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "a valley where a war might start"
+    ],
+    [
+      6,
+      "context",
+      "the job that needed doing"
+    ],
+    [
+      13,
+      "step",
+      "cheap, tough and easy to repair"
+    ],
+    [
+      20,
+      "step",
+      "built around its gun"
+    ],
+    [
+      35,
+      "step",
+      "surviving hits"
+    ],
+    [
+      43,
+      "step",
+      "why the engines sit so oddly"
+    ],
+    [
+      61,
+      "step",
+      "the firepower and its cost"
+    ],
+    [
+      71,
+      "turn",
+      "many want it retired"
+    ],
+    [
+      82,
+      "payoff",
+      "why it still has a place"
+    ]
+  ],
+  "notes": {
+    "summary": "Explains a strange-looking aircraft by starting from the battle it was designed for.",
+    "hook": "Opens on a map of a valley where an invasion was expected, not on the aircraft. The machine arrives as the answer.",
+    "pacing": "Steady at about 155 words a minute. Technical parts are broken up with footage.",
+    "visuals": "Real footage for scale and drama, 3D models and blueprints for what cannot be filmed.",
+    "text": "Place names and part labels only.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Every odd feature is presented as the answer to a specific danger. Later the machine is tested against its modern rivals."
+  },
+  "borrow": [
+    "Start with the problem, not the product",
+    "Explain each odd feature as the answer to a danger",
+    "Mix real footage for feeling with models for clarity"
+  ],
+  "avoid": [
+    "Listing specifications without the reason for them"
+  ]
+}

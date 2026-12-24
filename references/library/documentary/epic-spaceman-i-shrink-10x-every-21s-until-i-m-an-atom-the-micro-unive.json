@@ -1,0 +1,126 @@
+{
+  "title": "I shrink 10x every 21s until I'm an atom - The Micro Universe",
+  "creator": "Epic Spaceman",
+  "url": "https://www.youtube.com/watch?v=rn9dkV4sVYQ",
+  "category": "documentary",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "learning",
+      "entertaining"
+    ],
+    "topic": [
+      "science"
+    ],
+    "feel": [
+      "cinematic",
+      "playful",
+      "premium"
+    ],
+    "colour": [
+      "warm-tones",
+      "colourful"
+    ],
+    "camera": [
+      "3d-move"
+    ],
+    "graphics": [
+      "3d-objects"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "result-first"
+    ],
+    "structure": [
+      "step-by-step",
+      "single-idea"
+    ]
+  },
+  "measured": {
+    "seconds": 885,
+    "width": 3840,
+    "height": 2160,
+    "changes_per_min": null,
+    "words_per_min": 164,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 4721525,
+    "usual": 674000,
+    "subscribers": 723000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "ten times smaller every 21 seconds"
+    ],
+    [
+      3,
+      "promise",
+      "you will always remember the scale"
+    ],
+    [
+      7,
+      "step",
+      "grains, creatures and cells"
+    ],
+    [
+      18,
+      "step",
+      "bacteria and viruses"
+    ],
+    [
+      29,
+      "payoff",
+      "standing beside an atom"
+    ],
+    [
+      32,
+      "step",
+      "the whole trip as one map"
+    ],
+    [
+      46,
+      "turn",
+      "I have been tricking you about scale"
+    ],
+    [
+      72,
+      "close",
+      "why it still feels unimaginable"
+    ]
+  ],
+  "notes": {
+    "summary": "The host shrinks ten times every 21 seconds down to an atom, then turns the trip into a memory map.",
+    "hook": "Says exactly what will happen, how fast, and why it will be useful. The rule makes you want to see the end.",
+    "pacing": "About 165 words a minute, on a strict clock. The second half slows down to explain.",
+    "visuals": "The host in a spacesuit stands inside each world. A row of icons keeps every stage visible afterwards.",
+    "text": "Small scale numbers that he tells you to ignore.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "The journey is over by a third of the way. The rest looks back, fixes it in memory, then reveals a trick in how it was shown."
+  },
+  "borrow": [
+    "Set a simple rule and keep to it",
+    "Turn the journey into a map viewers can remember",
+    "Reveal afterwards how the picture misled them"
+  ],
+  "avoid": [
+    "Spending the biggest moment early with nothing to follow"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "title": "But what is a neural network? | Deep learning chapter 1",
+  "creator": "3Blue1Brown",
+  "url": "https://www.youtube.com/watch?v=aircAruvnKk",
+  "category": "faceless",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "learning"
+    ],
+    "topic": [
+      "ai",
+      "science"
+    ],
+    "feel": [
+      "clean",
+      "playful",
+      "calm"
+    ],
+    "colour": [
+      "dark",
+      "monochrome",
+      "one-accent"
+    ],
+    "camera": [
+      "not-studied"
+    ],
+    "graphics": [
+      "diagram"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "question"
+    ],
+    "structure": [
+      "framework",
+      "single-idea"
+    ]
+  },
+  "measured": {
+    "seconds": 1120,
+    "width": 1920,
+    "height": 1080,
+    "changes_per_min": null,
+    "words_per_min": 180,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 25868502,
+    "usual": 3400000,
+    "subscribers": 8850000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "you read it instantly, code cannot"
+    ],
+    [
+      6,
+      "promise",
+      "see what a network really is"
+    ],
+    [
+      14,
+      "step",
+      "a neuron holds a number"
+    ],
+    [
+      19,
+      "step",
+      "neurons form layers"
+    ],
+    [
+      30,
+      "context",
+      "why layers might make sense"
+    ],
+    [
+      46,
+      "step",
+      "one neuron spots one edge"
+    ],
+    [
+      62,
+      "turn",
+      "13,000 dials to set"
+    ],
+    [
+      67,
+      "step",
+      "what learning means"
+    ],
+    [
+      82,
+      "payoff",
+      "the whole thing is one function"
+    ],
+    [
+      88,
+      "close",
+      "what comes next"
+    ]
+  ],
+  "notes": {
+    "summary": "Builds a neural network from nothing on one growing diagram, using a badly drawn number three.",
+    "hook": "Shows a messy digit you read instantly, then asks you to write a program that does the same. Easy becomes hard in one line.",
+    "pacing": "About 180 words a minute, but the picture changes calmly. New notation waits until the idea is understood.",
+    "visuals": "Black background, one diagram that keeps growing. Small characters ask the questions a viewer would.",
+    "text": "Symbols and short labels only, coloured to match the part they describe.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Plain picture first, then why it might work, then the sums. States what will be left for the next part."
+  },
+  "borrow": [
+    "Keep one diagram and grow it",
+    "Give the intuition before the notation",
+    "Let a small character ask the viewer's question",
+    "Use one example the whole way"
+  ],
+  "avoid": [
+    "Introducing symbols before there is a reason for them"
+  ]
+}

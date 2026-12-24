@@ -1,0 +1,127 @@
+{
+  "title": "Why Dubai's Man-Made Islands Are Still Empty",
+  "creator": "neo",
+  "url": "https://www.youtube.com/watch?v=riETCR7FnZE",
+  "category": "faceless",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "slow"
+    ],
+    "purpose": [
+      "informing",
+      "learning"
+    ],
+    "topic": [
+      "history",
+      "business",
+      "culture"
+    ],
+    "feel": [
+      "calm",
+      "cinematic"
+    ],
+    "colour": [
+      "cool-tones"
+    ],
+    "camera": [
+      "not-studied"
+    ],
+    "graphics": [
+      "maps",
+      "b-roll"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "question"
+    ],
+    "structure": [
+      "story",
+      "investigation"
+    ]
+  },
+  "measured": {
+    "seconds": 656,
+    "width": 1920,
+    "height": 1080,
+    "changes_per_min": null,
+    "words_per_min": 138,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 34832486,
+    "usual": 1150000,
+    "subscribers": 3050000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "grand plan, empty islands, one question"
+    ],
+    [
+      7,
+      "context",
+      "why developers wanted new land"
+    ],
+    [
+      29,
+      "step",
+      "building begins and works"
+    ],
+    [
+      43,
+      "turn",
+      "the financial crisis stops everything"
+    ],
+    [
+      54,
+      "step",
+      "a stalled project is renamed and shrunk"
+    ],
+    [
+      66,
+      "proof",
+      "environmental and labour costs"
+    ],
+    [
+      76,
+      "payoff",
+      "what is really being built now"
+    ],
+    [
+      87,
+      "close",
+      "prestige can matter more than profit"
+    ]
+  ],
+  "notes": {
+    "summary": "Calm documentary on why artificial islands off Dubai stayed empty, told mostly through satellite and aerial pictures.",
+    "hook": "States the grand plan, then the gap: years after completion almost nothing is built. Ends the opening on one plain question.",
+    "pacing": "Unhurried, about 140 words a minute, with music-only gaps between chapters so pictures can breathe.",
+    "visuals": "Satellite and aerial views carry the story. The same coastline returns at different dates, so change is seen, not claimed.",
+    "text": "Very little text: small labels and dates laid over real pictures.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Ambition, early success, collapse, attempts at rescue, then a wider point about prestige projects. Widens only at the end."
+  },
+  "borrow": [
+    "Show the same place at two dates and let the viewer spot the change",
+    "Leave a wordless gap between chapters",
+    "End on what the case says about other places"
+  ],
+  "avoid": [
+    "Relying on aerial footage when the subject has no strong places"
+  ]
+}

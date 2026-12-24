@@ -1,0 +1,119 @@
+{
+  "title": "Why Lego won",
+  "creator": "Phil Edwards",
+  "url": "https://www.youtube.com/watch?v=pSdJBKhDmNo",
+  "category": "talking-head",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "learning",
+      "entertaining"
+    ],
+    "topic": [
+      "history",
+      "business",
+      "design"
+    ],
+    "feel": [
+      "warm",
+      "playful"
+    ],
+    "colour": [
+      "warm-tones",
+      "light"
+    ],
+    "camera": [
+      "static"
+    ],
+    "graphics": [
+      "object-in-hand",
+      "documents",
+      "archive-footage"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "reveal"
+    ],
+    "structure": [
+      "investigation",
+      "story"
+    ]
+  },
+  "measured": {
+    "seconds": 537,
+    "width": 3840,
+    "height": 2160,
+    "changes_per_min": null,
+    "words_per_min": 136,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 3186594,
+    "usual": 134000,
+    "subscribers": 549000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "this is not the brick you think it is"
+    ],
+    [
+      13,
+      "context",
+      "the company that came first"
+    ],
+    [
+      29,
+      "turn",
+      "turn the brick over: the real difference"
+    ],
+    [
+      47,
+      "step",
+      "selling a system, not a toy"
+    ],
+    [
+      69,
+      "proof",
+      "the inventions kept coming"
+    ],
+    [
+      84,
+      "payoff",
+      "they won because they never stopped"
+    ]
+  ],
+  "notes": {
+    "summary": "A small mystery about toy bricks, solved with patents, old adverts and the bricks themselves.",
+    "hook": "Holds up a brick and says it is not what you think. The proof is in his hand within seconds.",
+    "pacing": "Calm at about 135 words a minute, broken up by adverts and hands-on tests.",
+    "visuals": "Speaker at a desk, close-ups of hands building, and patent drawings animated over paper.",
+    "text": "Short labels drawn on the patent pictures.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Raises the easy answer, that the idea was copied, then keeps looking: better engineering, then a better idea of what the product was."
+  },
+  "borrow": [
+    "Open with a physical object that breaks an assumption",
+    "Offer the obvious answer, then go past it",
+    "Draw on original documents"
+  ],
+  "avoid": [
+    "Leaving the best object until the middle"
+  ]
+}

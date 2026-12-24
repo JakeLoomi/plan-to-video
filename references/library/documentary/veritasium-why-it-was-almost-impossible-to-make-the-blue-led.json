@@ -1,0 +1,143 @@
+{
+  "title": "Why It Was Almost Impossible to Make the Blue LED",
+  "creator": "Veritasium",
+  "url": "https://www.youtube.com/watch?v=AF8d72mA41M",
+  "category": "documentary",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "learning",
+      "inspiring"
+    ],
+    "topic": [
+      "science",
+      "tech",
+      "history"
+    ],
+    "feel": [
+      "cinematic",
+      "premium"
+    ],
+    "colour": [
+      "dark",
+      "colourful"
+    ],
+    "camera": [
+      "multi-angle"
+    ],
+    "graphics": [
+      "3d-objects",
+      "archive-footage",
+      "documents",
+      "diagram",
+      "object-in-hand"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "reveal",
+      "problem"
+    ],
+    "structure": [
+      "story",
+      "investigation"
+    ]
+  },
+  "measured": {
+    "seconds": 2024,
+    "width": 3840,
+    "height": 2160,
+    "changes_per_min": null,
+    "words_per_min": 152,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 58074208,
+    "usual": 8550000,
+    "subscribers": 21500000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "a common belief, corrected"
+    ],
+    [
+      3,
+      "context",
+      "giant companies fail for decades"
+    ],
+    [
+      6,
+      "step",
+      "an unlikely engineer bets on it"
+    ],
+    [
+      10,
+      "context",
+      "just enough physics"
+    ],
+    [
+      29,
+      "step",
+      "obstacle one: better crystals"
+    ],
+    [
+      53,
+      "turn",
+      "he is ordered to stop, and carries on"
+    ],
+    [
+      57,
+      "step",
+      "obstacles two and three"
+    ],
+    [
+      65,
+      "payoff",
+      "a bright blue light"
+    ],
+    [
+      77,
+      "turn",
+      "success, and almost no reward"
+    ],
+    [
+      82,
+      "close",
+      "how it changed the world"
+    ]
+  ],
+  "notes": {
+    "summary": "The race to make a blue light, told through one stubborn engineer nobody expected to win.",
+    "hook": "Corrects something you thought you knew, using a clear bulb in the hand. Then: every colour existed except one.",
+    "pacing": "About 150 words a minute over 34 minutes, alternating person, problem and physics.",
+    "visuals": "Glowing objects in dark rooms, old photos, 3D atoms and the real person interviewed.",
+    "text": "Progress is counted in named obstacles, so viewers know how far there is to go.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Three clear obstacles. Science is explained only when the hero needs it, and winning brings a new conflict."
+  },
+  "borrow": [
+    "Name the obstacles early, then count them off",
+    "Teach only when the hero needs it",
+    "Choose the unlikely path and show why others avoided it",
+    "After the win, show the cost"
+  ],
+  "avoid": [
+    "Placing all the theory in one long block"
+  ]
+}

@@ -72,7 +72,7 @@ function check(entries) {
     for (const g of GROUPS) {
       const list = e.tags?.[g];
       if (!Array.isArray(list) || !list.length) bad(`needs at least one "${g}" tag`);
-      else for (const t of list) if (!TAGS[g][t]) bad(`unknown ${g} tag "${t}"`);
+      else if (list.join() !== "not-studied") for (const t of list) if (!TAGS[g][t]) bad(`unknown ${g} tag "${t}"`);
     }
     if (!(e.measured?.seconds > 0)) bad("measured.seconds is missing");
     for (const n of NOTES) {
@@ -140,7 +140,10 @@ if (cmd === "search") {
     console.log(`Visual changes a minute: ${range("changes_per_min")}   Words a minute: ${range("words_per_min")}\n`);
     const shaped = best.filter((r) => r.shape);
     if (shaped.length) console.log(`SHAPE\n${shaped.map((r) => `- ${r.title}${r.reach ? ` (${(r.reach.views / r.reach.usual).toFixed(1)}x its channel's usual views)` : ""}: ${r.shape.map(([p, role, what]) => `${p}% ${role}, ${what}`).join("; ")}`).join("\n")}\n`);
-    for (const n of ["hook", "pacing", "visuals", "text", "sound", "script"]) console.log(`${n.toUpperCase()}\n${best.map((r) => `- ${r.notes[n]}`).join("\n")}\n`);
+    for (const n of ["hook", "pacing", "visuals", "text", "sound", "script"]) {
+      const known = best.map((r) => r.notes[n]).filter((t) => !/^not studied/i.test(t));
+      console.log(`${n.toUpperCase()}\n${known.map((t) => `- ${t}`).join("\n") || "- Not studied in these. Use docs/STORY.md."}\n`);
+    }
     for (const k of ["borrow", "avoid"]) console.log(`${k.toUpperCase()}\n${[...new Set(best.flatMap((r) => r[k]))].map((x) => `- ${x}`).join("\n")}\n`);
   }
 } else if (cmd === "add") add(arg ?? "");

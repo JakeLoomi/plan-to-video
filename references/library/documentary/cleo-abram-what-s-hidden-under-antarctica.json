@@ -1,0 +1,132 @@
+{
+  "title": "What's Hidden Under Antarctica?",
+  "creator": "Cleo Abram",
+  "url": "https://www.youtube.com/watch?v=XfGEMCb6BQU",
+  "category": "documentary",
+  "tags": {
+    "length": [
+      "long-form"
+    ],
+    "orientation": [
+      "horizontal"
+    ],
+    "pace": [
+      "steady"
+    ],
+    "purpose": [
+      "learning",
+      "inspiring"
+    ],
+    "topic": [
+      "science"
+    ],
+    "feel": [
+      "cinematic",
+      "bold",
+      "warm"
+    ],
+    "colour": [
+      "cool-tones",
+      "colourful"
+    ],
+    "camera": [
+      "handheld",
+      "3d-move"
+    ],
+    "graphics": [
+      "3d-objects",
+      "maps",
+      "diagram",
+      "b-roll"
+    ],
+    "transitions": [
+      "not-studied"
+    ],
+    "sound": [
+      "not-studied"
+    ],
+    "hook": [
+      "reveal",
+      "question"
+    ],
+    "structure": [
+      "investigation",
+      "step-by-step"
+    ]
+  },
+  "measured": {
+    "seconds": 1129,
+    "width": 3840,
+    "height": 2160,
+    "changes_per_min": null,
+    "words_per_min": 162,
+    "loudness_lufs": null,
+    "palette": []
+  },
+  "reach": {
+    "views": 11226388,
+    "usual": 3350000,
+    "subscribers": 9400000,
+    "checked": "2026-12-24"
+  },
+  "shape": [
+    [
+      0,
+      "hook",
+      "something is hidden under the ice"
+    ],
+    [
+      10,
+      "context",
+      "the ice is far thicker than you think"
+    ],
+    [
+      13,
+      "step",
+      "the first layers, and a real crevasse"
+    ],
+    [
+      34,
+      "step",
+      "deeper means further back in time"
+    ],
+    [
+      56,
+      "turn",
+      "a huge lake where none should be"
+    ],
+    [
+      72,
+      "step",
+      "three teams race to reach it"
+    ],
+    [
+      81,
+      "payoff",
+      "what was living there"
+    ],
+    [
+      90,
+      "close",
+      "what it means for life elsewhere"
+    ]
+  ],
+  "notes": {
+    "summary": "Drills down through Antarctica on screen, with depth doubling as a journey back in time.",
+    "hook": "All you see is white, but something is hidden below. A team drilled for 28 years, then suddenly stopped.",
+    "pacing": "About 160 words a minute, moving between animation and real travel.",
+    "visuals": "One drill travelling down through blue ice links every section. Real field footage shows the scale and danger.",
+    "text": "Depth and date counters travel with the drill.",
+    "sound": "Not studied: added from public information, without listening to the mix.",
+    "script": "Each chapter is a question a curious person would ask next. The secret named in the first minute is reached at about halfway."
+  },
+  "borrow": [
+    "Use one moving object to link every section",
+    "Let a counter carry the facts",
+    "Write chapters as the viewer's next question",
+    "Go there: real footage earns trust"
+  ],
+  "avoid": [
+    "Outros that run past the last idea"
+  ]
+}
