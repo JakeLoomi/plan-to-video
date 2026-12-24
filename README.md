@@ -21,16 +21,14 @@ So this gives your AI the knowledge and the tools, in the open, where anyone can
 ## How it works
 
 ```mermaid
-flowchart LR
-  A[Your recording, script or screens] --> B[Find matching references]
-  L[(Shared library)] --> B
-  B --> C[Plan the story: words, picture, edit, music]
-  C --> D[Check the plan]
-  D --> E{You approve?}
+flowchart TD
+  L[(Shared library of references)] --> C
+  A[Your recording, script or screens] --> C[Plan the story: words, picture, edit, music]
+  C --> E{You approve?}
   E -- change it --> C
   E -- yes --> F[Build and render on your computer]
   F --> G[Your feedback]
-  G -- rules, styles, references --> L
+  G -- what it learned --> L
 ```
 
 1. **It draws on references.** Your AI searches a tagged library of notes on videos that work, and reads only the few that fit.
