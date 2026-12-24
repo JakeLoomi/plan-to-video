@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+__pycache__/
+/video/
+
+# your footage and working files stay private
+/plan.json
+/transcript*.json
+/broll/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav

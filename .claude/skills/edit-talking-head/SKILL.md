@@ -1,0 +1,50 @@
+---
+name: edit-talking-head
+description: Edit a talking-head recording into a finished 16:9 YouTube video with on-screen graphics, calm camera moves and quiet sound effects. Use when the user has a video of themselves talking (clip.mp4) and wants it edited, or wants changes to a video made with this project.
+---
+
+# Edit a talking-head video
+
+One recording in, one MP4 out. `plan.json` is the whole edit; `build.mjs` turns it into a HyperFrames project.
+Read `docs/STYLE.md` before planning and `docs/PLAN.md` before writing the plan.
+
+## 1. Set up (first time only)
+Check for `ffmpeg`, Node 22.19+, `node_modules` and `.venv`. If something is missing, say what and ask before installing. Steps are in `README.md`.
+
+## 2. Transcribe
+`.venv/Scripts/python transcribe.py clip.mp4` (macOS/Linux: `.venv/bin/python`). It writes `transcript.json` with a start time for every word.
+Words marked `(?0.xx)` are uncertain: check them against the context, and ask if one would end up on screen.
+
+## 3. Look at the footage
+Extract about six frames across the clip with ffmpeg and view them. Note, in 1920x1080 pixels:
+- `face`: `[x of the face, y that zooms hold still]`. Use 1080 for y if the chin is near the bottom edge.
+- `pip_crop`: pixels to trim from each side for the small webcam box, so head and shoulders fill it.
+- Which side has free space for text.
+
+## 4. Plan
+Write `plan.json`. Choose a mode for each idea:
+- `webcam`: hook, stories, opinions, sign-off.
+- `pip`: the default for explaining. Graphics with a small webcam box, bottom right.
+- `full`: graphs, or flows of 4+ steps.
+
+One idea per scene. Set each item's `at` to the moment its word is spoken. Use the speaker's own words, 1-4 per item. Never invent figures; if a graph needs them, use the numbers spoken or label it "Example figures".
+Run `node build.mjs --check`, then show the plan as a table (time, mode, layout, what appears, sound) and list missing b-roll with timestamps. **Wait for the user's OK before rendering.**
+
+## 5. Build and inspect
+1. `node build.mjs`. The first build of a clip is slow, because it cuts the speaker out frame by frame. Run it in the background.
+2. `npx hyperframes check video`. Fix every error. `line_unread` warnings mean text is on screen too briefly.
+3. `npx hyperframes snapshot video --at 1.8,3.2,... --no-end -o <temp folder>` with one time per graphic. Look at the images. Text must not touch the head, the frame edge or the webcam box.
+
+## 6. Render and verify
+1. If `output.mp4` exists, copy it to `output-vN.mp4` first.
+2. `npx hyperframes render video -o output.mp4 -q high`
+3. Check the duration with ffprobe, the loudness with `ffmpeg -i output.mp4 -af ebur128=peak=true -f null -` (about -14 LUFS, peak under -1 dB), and a few frames from the MP4 itself.
+4. Report what was made, what is still missing, and any recording problem worth fixing next time.
+
+## Changing a finished video
+Most feedback is an edit to `plan.json`. Change `templates.mjs` only for the look of every video. When a preference will apply to future videos, add it to `docs/STYLE.md`.
+
+## Rules
+- Sounds must be CC0, with title, author, licence and source in `sounds.json`. The build refuses others.
+- Ask before downloading or installing anything.
+- Never change the source recording, and never commit footage, transcripts or renders.

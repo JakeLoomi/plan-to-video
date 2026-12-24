@@ -1,0 +1,188 @@
+{
+  "source": "clip.mp4",
+  "duration": 20,
+  "face": [
+    960,
+    1080
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 4,
+      "mode": "webcam",
+      "layout": "behind",
+      "focus": [
+        0.9,
+        3.9
+      ],
+      "items": [
+        {
+          "at": 1.2,
+          "text": "effort",
+          "out": 2.4,
+          "strike_at": 1.9,
+          "side": "left"
+        },
+        {
+          "at": 2.6,
+          "text": "systems",
+          "side": "left",
+          "color": "green",
+          "sound": "click"
+        }
+      ]
+    },
+    {
+      "id": "steps",
+      "start": 4,
+      "end": 7.5,
+      "mode": "pip",
+      "layout": "tiles",
+      "title": "How it works",
+      "connector": "arrow",
+      "transition": "swoosh",
+      "items": [
+        {
+          "at": 4.6,
+          "text": "Record",
+          "icon": "record"
+        },
+        {
+          "at": 5.4,
+          "text": "Plan",
+          "icon": "list"
+        },
+        {
+          "at": 6.2,
+          "text": "Render",
+          "icon": "monitor",
+          "sound": "click"
+        }
+      ]
+    },
+    {
+      "id": "graph",
+      "start": 7.5,
+      "end": 10.5,
+      "mode": "full",
+      "layout": "graph",
+      "title": "Editing time",
+      "note": "Example figures",
+      "unit": "h",
+      "items": [
+        {
+          "at": 7.9,
+          "text": "Week 1",
+          "value": 6,
+          "color": "red"
+        },
+        {
+          "at": 8.5,
+          "text": "Week 2",
+          "value": 3
+        },
+        {
+          "at": 9.1,
+          "text": "Week 3",
+          "value": 1,
+          "color": "green"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "start": 10.5,
+      "end": 13,
+      "mode": "pip",
+      "layout": "bullets",
+      "title": "Runs on",
+      "items": [
+        {
+          "at": 10.9,
+          "text": "HyperFrames",
+          "icon": "film"
+        },
+        {
+          "at": 11.4,
+          "text": "FFmpeg",
+          "icon": "terminal"
+        },
+        {
+          "at": 11.9,
+          "text": "Whisper",
+          "icon": "wave"
+        }
+      ]
+    },
+    {
+      "id": "number",
+      "start": 13,
+      "end": 15.5,
+      "mode": "pip",
+      "layout": "statement",
+      "title": "Target",
+      "items": [
+        {
+          "at": 13.3,
+          "text": "6 hours",
+          "swap": true,
+          "strike_at": 13.9,
+          "out": 14.3
+        },
+        {
+          "at": 14.4,
+          "text": "1 hour",
+          "swap": true,
+          "color": "green",
+          "sound": "click"
+        },
+        {
+          "at": 14.6,
+          "text": "per video",
+          "size": "small"
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "start": 15.5,
+      "end": 17.5,
+      "mode": "pip",
+      "layout": null,
+      "fallback_mode": "webcam",
+      "broll": {
+        "need": "Screen recording of a render",
+        "start": 15.5,
+        "end": 17.5,
+        "required": true,
+        "file": null
+      }
+    },
+    {
+      "id": "sign-off",
+      "start": 17.5,
+      "end": 20,
+      "mode": "webcam",
+      "layout": "float",
+      "focus": [
+        17.5,
+        20
+      ],
+      "items": [
+        {
+          "at": 17.8,
+          "text": "Try it",
+          "icon": "play",
+          "slot": "lt"
+        },
+        {
+          "at": 18.4,
+          "text": "Tell me",
+          "icon": "chat",
+          "slot": "lm"
+        }
+      ]
+    }
+  ]
+}

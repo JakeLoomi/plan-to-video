@@ -1,0 +1,15 @@
+{
+  "name": "talking-head-editor",
+  "version": "0.1.0",
+  "description": "Turn one talking-head recording into an edited YouTube video with Claude Code and HyperFrames",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node build.mjs examples/plan.json --check",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "hyperframes": "0.10.68"
+  }
+}

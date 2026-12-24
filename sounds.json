@@ -1,0 +1,30 @@
+{
+  "click": [
+    {
+      "file": "assets/sfx/click-1.mp3",
+      "trim": 0,
+      "title": "Soft UI Button Click",
+      "author": "Jummit",
+      "license": "CC0 1.0",
+      "source": "https://freesound.org/people/Jummit/sounds/528561/"
+    },
+    {
+      "file": "assets/sfx/click-2.mp3",
+      "trim": 0.155,
+      "title": "Mouse Click",
+      "author": "Sillyslimeball",
+      "license": "CC0 1.0",
+      "source": "https://freesound.org/people/Sillyslimeball/sounds/333575/"
+    }
+  ],
+  "swoosh": [
+    {
+      "file": "assets/sfx/swoosh-1.mp3",
+      "trim": 0,
+      "title": "FX - Swoosh - Light",
+      "author": "bolkmar",
+      "license": "CC0 1.0",
+      "source": "https://freesound.org/people/bolkmar/sounds/475132/"
+    }
+  ]
+}
